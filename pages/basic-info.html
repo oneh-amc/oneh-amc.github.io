@@ -1,0 +1,2525 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="원헬스동물의료센터의 반려동물 기본정보 가이드. 강아지와 고양이의 예방접종 스케줄, 건강검진 안내, 영양관리, 계절별 건강관리 팁을 제공합니다.">
+    <meta name="keywords" content="동물병원, 반려동물, 예방접종, 건강검진, 강아지, 고양이, 영양관리, 반려동물보험, 울산">
+    <meta property="og:title" content="반려동물 기본정보 안내 | 원헬스동물의료센터">
+    <meta property="og:description" content="강아지와 고양이를 위한 예방접종, 건강검진, 식이관리, 계절별 건강관리 정보를 한눈에 확인하세요.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="../images/basic-info-og.jpg">
+    <meta name="author" content="원헬스동물의료센터">
+    <title>반려동물 기본정보 안내 | 원헬스동물의료센터</title>
+    <style>
+/* ============================================
+   OneHealth Animal Medical Center Blog
+   Professional Veterinary Blog Stylesheet
+   ============================================ */
+
+:root {
+  --navy: #1B3A5C;
+  --navy-dark: #132B45;
+  --teal: #2A7F8E;
+  --teal-light: #3A9FB0;
+  --teal-bg: #E8F4F6;
+  --warm-white: #FAFBFC;
+  --light-bg: #F0F5F8;
+  --dark-text: #2D3436;
+  --med-text: #555B60;
+  --light-text: #8E9499;
+  --border: #E1E5E8;
+  --white: #FFFFFF;
+  --accent-orange: #E67E22;
+  --accent-green: #27AE60;
+  --shadow-sm: 0 1px 3px rgba(27,58,92,0.08);
+  --shadow-md: 0 4px 12px rgba(27,58,92,0.1);
+  --shadow-lg: 0 8px 30px rgba(27,58,92,0.12);
+  --radius: 12px;
+  --radius-sm: 8px;
+  --max-width: 1200px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Reset & Base */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--dark-text);
+  background: var(--warm-white);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--teal); text-decoration: none; transition: var(--transition); }
+a:hover { color: var(--navy); }
+
+img { max-width: 100%; height: auto; display: block; }
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ============ HEADER ============ */
+.site-header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.95);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(135deg, var(--teal), var(--navy));
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.logo-text h1 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+.logo-text span {
+  font-size: 12px;
+  color: var(--light-text);
+  letter-spacing: 0.5px;
+}
+
+/* Navigation */
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 4px;
+}
+
+.main-nav a {
+  display: block;
+  padding: 8px 16px;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: var(--med-text);
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.main-nav a:hover, .main-nav a.active {
+  color: var(--teal);
+  background: var(--teal-bg);
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: var(--navy);
+  cursor: pointer;
+  padding: 8px;
+}
+
+/* ============ HERO ============ */
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 50%, #1a4a6e 100%);
+  color: white;
+  padding: 80px 0 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(42,127,142,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  background: rgba(42,127,142,0.3);
+  border: 1px solid rgba(42,127,142,0.5);
+  border-radius: 20px;
+  font-size: 13px;
+  color: #8ED8E4;
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+}
+
+.hero h2 {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 16px;
+  letter-spacing: -0.5px;
+}
+
+.hero h2 em {
+  font-style: normal;
+  color: var(--teal-light);
+}
+
+.hero p.subtitle {
+  font-size: 18px;
+  color: rgba(255,255,255,0.75);
+  max-width: 600px;
+  margin: 0 auto 32px;
+  line-height: 1.6;
+}
+
+.hero-contact {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.hero-contact .btn-primary {
+  background: var(--teal);
+  color: white;
+}
+
+.hero-contact .btn-primary:hover {
+  background: var(--teal-light);
+  transform: translateY(-1px);
+}
+
+.hero-contact .btn-secondary {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: white;
+}
+
+.hero-contact .btn-secondary:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* ============ SPECIALTIES (5 features) ============ */
+.specialties {
+  padding: 60px 0;
+  background: var(--white);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.section-header p {
+  color: var(--med-text);
+  font-size: 16px;
+}
+
+.specialty-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.specialty-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 20px;
+  text-align: center;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.specialty-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--teal), var(--navy));
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.specialty-card:hover {
+  border-color: var(--teal);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.specialty-card:hover::before { opacity: 1; }
+
+.specialty-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 16px;
+  background: var(--teal-bg);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  transition: var(--transition);
+}
+
+.specialty-card:hover .specialty-icon {
+  background: var(--teal);
+  color: white;
+  transform: scale(1.05);
+}
+
+.specialty-card h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.specialty-card p {
+  font-size: 13px;
+  color: var(--med-text);
+  line-height: 1.5;
+}
+
+/* ============ ABOUT SECTION ============ */
+.about-section {
+  padding: 60px 0;
+  background: var(--light-bg);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.about-content h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+.about-content p {
+  color: var(--med-text);
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.stat-item {
+  background: var(--white);
+  padding: 20px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+
+.stat-item .number {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--teal);
+  display: block;
+}
+
+.stat-item .label {
+  font-size: 13px;
+  color: var(--light-text);
+  margin-top: 4px;
+}
+
+.about-team {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: var(--shadow-md);
+}
+
+.team-header {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--teal-bg);
+}
+
+.team-member {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.team-member:last-child { border-bottom: none; }
+
+.member-avatar {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, var(--teal-bg), var(--light-bg));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.member-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.member-info span {
+  font-size: 12.5px;
+  color: var(--light-text);
+}
+
+/* ============ BLOG POSTS ============ */
+.blog-section {
+  padding: 60px 0;
+}
+
+.category-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.category-tab {
+  padding: 8px 20px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--med-text);
+  background: var(--white);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.category-tab:hover, .category-tab.active {
+  background: var(--teal);
+  color: white;
+  border-color: var(--teal);
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.post-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.post-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.post-thumb {
+  height: 180px;
+  background: linear-gradient(135deg, var(--teal-bg), var(--light-bg));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  position: relative;
+}
+
+.post-category-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: white;
+}
+
+.badge-internal { background: var(--teal); }
+.badge-surgery { background: var(--accent-orange); }
+.badge-info { background: var(--accent-green); }
+.badge-case { background: var(--navy); }
+
+.post-body {
+  padding: 20px;
+}
+
+.post-body h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--dark-text);
+  margin-bottom: 8px;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.post-body p {
+  font-size: 13.5px;
+  color: var(--light-text);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.post-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: var(--light-text);
+}
+
+/* ============ INFO SECTION ============ */
+.info-section {
+  padding: 60px 0;
+  background: var(--light-bg);
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.info-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.info-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.info-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.info-card ul {
+  list-style: none;
+}
+
+.info-card li {
+  padding: 6px 0;
+  font-size: 14px;
+  color: var(--med-text);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-card li:last-child { border-bottom: none; }
+
+.info-card li::before {
+  content: '›';
+  color: var(--teal);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+/* ============ CONTACT BAR ============ */
+.contact-bar {
+  background: var(--navy);
+  color: white;
+  padding: 40px 0;
+}
+
+.contact-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.contact-info {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-item .icon {
+  width: 36px;
+  height: 36px;
+  background: rgba(42,127,142,0.3);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.contact-item .detail label {
+  font-size: 11px;
+  color: rgba(255,255,255,0.5);
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.contact-item .detail span {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ============ FOOTER ============ */
+.site-footer {
+  background: var(--navy-dark);
+  color: rgba(255,255,255,0.6);
+  padding: 32px 0;
+  font-size: 13px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: rgba(255,255,255,0.5);
+  font-size: 13px;
+}
+
+.footer-links a:hover { color: var(--teal-light); }
+
+/* ============ ARTICLE PAGE ============ */
+.article-page {
+  padding: 48px 0;
+}
+
+.article-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.article-header {
+  margin-bottom: 32px;
+}
+
+.article-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+
+.article-meta {
+  display: flex;
+  gap: 16px;
+  color: var(--light-text);
+  font-size: 14px;
+}
+
+.article-content {
+  font-size: 16px;
+  line-height: 1.85;
+  color: var(--dark-text);
+}
+
+.article-content h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 40px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--teal-bg);
+}
+
+.article-content h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--navy);
+  margin: 32px 0 12px;
+}
+
+.article-content p { margin-bottom: 16px; }
+
+.article-content ul, .article-content ol {
+  margin: 16px 0;
+  padding-left: 24px;
+}
+
+.article-content li { margin-bottom: 8px; }
+
+.article-content blockquote {
+  border-left: 4px solid var(--teal);
+  background: var(--teal-bg);
+  padding: 16px 24px;
+  margin: 24px 0;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-style: italic;
+  color: var(--navy);
+}
+
+.case-flow {
+  display: flex;
+  gap: 8px;
+  margin: 24px 0;
+  flex-wrap: wrap;
+}
+
+.case-step {
+  flex: 1;
+  min-width: 120px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  text-align: center;
+  position: relative;
+}
+
+.case-step::after {
+  content: '→';
+  position: absolute;
+  right: -16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--teal);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.case-step:last-child::after { display: none; }
+
+.case-step .step-label {
+  font-size: 11px;
+  color: var(--teal);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.case-step .step-content {
+  font-size: 13px;
+  color: var(--dark-text);
+  margin-top: 4px;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 1024px) {
+  .specialty-grid { grid-template-columns: repeat(3, 1fr); }
+  .posts-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .nav-toggle { display: block; }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 16px;
+    box-shadow: var(--shadow-md);
+  }
+
+  .main-nav.open { display: block; }
+  .main-nav ul { flex-direction: column; }
+
+  .hero h2 { font-size: 28px; }
+  .hero p.subtitle { font-size: 16px; }
+
+  .specialty-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-grid { grid-template-columns: 1fr; }
+  .posts-grid { grid-template-columns: 1fr; }
+  .info-grid { grid-template-columns: 1fr; }
+  .contact-inner { flex-direction: column; text-align: center; }
+  .contact-info { justify-content: center; }
+}
+
+@media (max-width: 480px) {
+  .specialty-grid { grid-template-columns: 1fr; }
+  .hero { padding: 48px 0 40px; }
+  .hero h2 { font-size: 24px; }
+  .header-inner { padding: 12px 16px; }
+}
+
+</style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["FAQPage", "MedicalWebPage"],
+      "name": "반려동물 기본정보 안내",
+      "description": "원헬스동물의료센터의 반려동물 케어 가이드",
+      "url": "https://onehealth.medical/pages/basic-info.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "원헬스동물의료센터",
+        "logo": "../images/logo.jpg",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "울산광역시 남구 북부순환도로 23 경민빌딩 1층",
+          "addressLocality": "울산광역시",
+          "addressRegion": "남구",
+          "postalCode": "44688",
+          "addressCountry": "KR"
+        },
+        "telephone": "052-247-7975",
+        "url": "https://onehealth.medical"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "원헬스동물의료센터"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "강아지 예방접종은 언제부터 시작해야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "강아지는 생후 6주부터 예방접종을 시작하며, 3주 간격으로 3회 기초접종을 진행합니다. 이후 매년 추가접종으로 관리합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "반려동물 건강검진은 얼마나 자주 받아야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "성견/성묘는 연 1회, 시니어 반려동물(7세 이상)은 연 2회 정도의 건강검진을 권장합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "여름철 열사병 증상은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "과도한 헐떡임, 무기력함, 유연성 상실, 안구 충혈 등이 주요 증상입니다. 의심 시 즉시 병원을 방문하세요."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalWebPage",
+      "name": "반려동물 기본정보 안내",
+      "description": "반려동물의 기본 건강관리 및 예방접종, 영양관리 정보",
+      "url": "https://onehealth.medical/pages/basic-info.html",
+      "about": {
+        "@type": "MedicalEntity",
+        "name": "반려동물 건강관리"
+      },
+      "lastReviewed": "2026-03-18",
+      "reviewedBy": {
+        "@type": "Organization",
+        "name": "원헬스동물의료센터"
+      },
+      "isAccessibleForFree": true
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="../index.html">
+                    <img src="../images/logo.jpg" alt="원헬스동물의료센터">
+                    <span class="logo-text">원헬스동물의료센터</span>
+                </a>
+            </div>
+            <div class="header-info">
+                <div class="phone">
+                    <a href="tel:052-247-7975">
+                        <span class="icon">☎</span>
+                        052-247-7975
+                    </a>
+                </div>
+                <div class="location">
+                    <span class="icon">📍</span>
+                    울산광역시 남구 북부순환도로 23 경민빌딩 1층
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">홈</a></li>
+            <li><a href="hospital.html" class="nav-link">병원 안내</a></li>
+            <li><a href="pet-health.html" class="nav-link">반려동물정보</a></li>
+            <li><a href="basic-info.html" class="nav-link active">기본정보</a></li>
+            <li><a href="cases.html" class="nav-link">진료케이스</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb" aria-label="breadcrumb">
+            <ul>
+                <li><a href="../index.html">홈</a></li>
+                <li><a href="#">기본정보 안내</a></li>
+            </ul>
+        </nav>
+
+        <!-- Page Header -->
+        <section class="page-header">
+            <h1>반려동물 기본정보 안내</h1>
+            <p class="subtitle">건강한 반려동물을 위한 필수 관리 정보를 제공합니다</p>
+        </section>
+
+        <!-- Table of Contents -->
+        <section class="table-of-contents">
+            <h2>목차</h2>
+            <ul class="toc-list">
+                <li><a href="#vaccination">예방접종 스케줄</a></li>
+                <li><a href="#health-checkup">건강검진 안내</a></li>
+                <li><a href="#nutrition">식이 및 영양 관리</a></li>
+                <li><a href="#seasonal-care">계절별 건강관리</a></li>
+                <li><a href="#new-pet-guide">신규 입양 가이드</a></li>
+            </ul>
+        </section>
+
+        <!-- 예방접종 섹션 -->
+        <section id="vaccination" class="content-section">
+            <h2>예방접종 스케줄</h2>
+            <p class="section-intro">적절한 예방접종은 반려동물의 건강을 지키는 가장 기본적인 방법입니다. 생애 주기별 필수 접종을 안내합니다.</p>
+
+            <!-- 강아지 예방접종 -->
+            <article class="subsection">
+                <h3>강아지 예방접종 스케줄</h3>
+                <p>강아지는 생후 6주부터 예방접종을 시작하며, 3주 간격으로 3회의 기초접종을 진행합니다. 이후 매년 추가접종으로 면역력을 유지합니다.</p>
+
+                <table class="vaccine-schedule">
+                    <caption>강아지 필수 예방접종 일정</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">연령</th>
+                            <th scope="col">백신</th>
+                            <th scope="col">항목</th>
+                            <th scope="col">비고</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="3">생후 6-8주</td>
+                            <td rowspan="3">1차 기초접종</td>
+                            <td>DHPP (6in1)</td>
+                            <td>디스템퍼, 감염성 간염, 파보바이러스, 파라인플루엔자</td>
+                        </tr>
+                        <tr>
+                            <td>코로나바이러스</td>
+                            <td>선택 접종</td>
+                        </tr>
+                        <tr>
+                            <td>광견병 백신</td>
+                            <td>생후 8주 이상</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="3">생후 9-11주</td>
+                            <td rowspan="3">2차 기초접종</td>
+                            <td>DHPP (6in1)</td>
+                            <td>1차와 동일</td>
+                        </tr>
+                        <tr>
+                            <td>코로나바이러스</td>
+                            <td>선택 접종</td>
+                        </tr>
+                        <tr>
+                            <td>광견병 백신</td>
+                            <td>재접종</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="3">생후 12-16주</td>
+                            <td rowspan="3">3차 기초접종</td>
+                            <td>DHPP (6in1)</td>
+                            <td>1, 2차와 동일</td>
+                        </tr>
+                        <tr>
+                            <td>레플토스피라</td>
+                            <td>2주 후 재접종</td>
+                        </tr>
+                        <tr>
+                            <td>광견병 백신</td>
+                            <td>재접종</td>
+                        </tr>
+                        <tr>
+                            <td>생후 12-16주</td>
+                            <td>광견병 1차</td>
+                            <td>광견병</td>
+                            <td>1년 후 재접종</td>
+                        </tr>
+                        <tr>
+                            <td>1년 후</td>
+                            <td>추가접종</td>
+                            <td>DHPP, 광견병</td>
+                            <td>기초접종 후 1년 후</td>
+                        </tr>
+                        <tr>
+                            <td>매년</td>
+                            <td>정기접종</td>
+                            <td>DHPP, 광견병</td>
+                            <td>1차 추가접종 이후</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="info-box warning">
+                    <strong>주의사항:</strong> 접종 전 건강검진을 통해 접종 가능 상태를 확인하는 것이 좋습니다. 아픈 상태에서의 접종은 효과가 떨어질 수 있습니다.
+                </div>
+            </article>
+
+            <!-- 고양이 예방접종 -->
+            <article class="subsection">
+                <h3>고양이 예방접종 스케줄</h3>
+                <p>고양이는 생후 8-9주부터 접종을 시작하며, 3주 간격으로 기초접종을 진행합니다. 실내 고양이도 가정 내 바이러스 감염 위험이 있으므로 접종이 필요합니다.</p>
+
+                <table class="vaccine-schedule">
+                    <caption>고양이 필수 예방접종 일정</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">연령</th>
+                            <th scope="col">백신</th>
+                            <th scope="col">항목</th>
+                            <th scope="col">접종 대상</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2">생후 8-9주</td>
+                            <td rowspan="2">1차 기초접종</td>
+                            <td>FVRCP (3in1)</td>
+                            <td>모든 고양이</td>
+                        </tr>
+                        <tr>
+                            <td>백혈병 백신</td>
+                            <td>실내외 모든 고양이</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">생후 11-12주</td>
+                            <td rowspan="2">2차 기초접종</td>
+                            <td>FVRCP (3in1)</td>
+                            <td>모든 고양이</td>
+                        </tr>
+                        <tr>
+                            <td>백혈병 백신</td>
+                            <td>재접종</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">생후 14-16주</td>
+                            <td rowspan="2">3차 기초접종</td>
+                            <td>FVRCP (3in1)</td>
+                            <td>모든 고양이</td>
+                        </tr>
+                        <tr>
+                            <td>광견병 백신</td>
+                            <td>필수 (실외 활동 고양이)</td>
+                        </tr>
+                        <tr>
+                            <td>1년 후</td>
+                            <td>추가접종</td>
+                            <td>FVRCP, 백혈병, 광견병</td>
+                            <td>기초접종 후 1년</td>
+                        </tr>
+                        <tr>
+                            <td>매 3년</td>
+                            <td>정기접종</td>
+                            <td>FVRCP</td>
+                            <td>추가접종 후</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="info-box">
+                    <strong>팁:</strong> 실내에만 머무르는 고양이도 질병 전파 위험(보호자의 의류 등을 통한)이 있으므로 백신 접종이 권장됩니다.
+                </div>
+            </article>
+
+            <!-- 광견병 특별 안내 -->
+            <article class="subsection highlight-box">
+                <h3>광견병 접종 안내</h3>
+                <p>광견병은 사람에게도 전염될 수 있는 치명적인 질병입니다. 대한민국은 광견병 상시 발생 지역으로 분류되어 있으며, <strong>광견병 접종은 법적 의무사항</strong>입니다.</p>
+                <ul class="benefits-list">
+                    <li>광견병 접종 증명서는 해외 여행, 항공사 탑승 시 필요합니다</li>
+                    <li>매년 정기적인 추가접종으로 면역력을 유지해야 합니다</li>
+                    <li>광견병 예방접종 기록은 반드시 보관하세요</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- 건강검진 섹션 -->
+        <section id="health-checkup" class="content-section">
+            <h2>건강검진 안내</h2>
+            <p class="section-intro">정기적인 건강검진은 질병을 조기에 발견하고 예방하는 가장 효과적인 방법입니다. 연령별 검진 항목과 주기를 안내합니다.</p>
+
+            <!-- 검진 주기 -->
+            <article class="subsection">
+                <h3>연령별 검진 주기</h3>
+                <p>반려동물의 나이에 따라 적절한 검진 주기를 유지하는 것이 중요합니다.</p>
+
+                <div class="checkup-schedule">
+                    <div class="age-group">
+                        <h4>어린 반려동물 (1-6세)</h4>
+                        <p class="schedule-info"><strong>권장 주기:</strong> 연 1회</p>
+                        <p class="schedule-desc">건강한 상태 유지, 질병 조기 발견</p>
+                    </div>
+                    <div class="age-group">
+                        <h4>성인 반려동물 (7-10세)</h4>
+                        <p class="schedule-info"><strong>권장 주기:</strong> 연 1-2회</p>
+                        <p class="schedule-desc">만성질환 관찰, 노화 신호 감지</p>
+                    </div>
+                    <div class="age-group highlight">
+                        <h4>시니어 반려동물 (11세 이상)</h4>
+                        <p class="schedule-info"><strong>권장 주기:</strong> 연 2-4회</p>
+                        <p class="schedule-desc">질환 조기 진단, 건강 모니터링</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 연령별 검진 항목 -->
+            <article class="subsection">
+                <h3>연령별 권장 검사 항목</h3>
+
+                <table class="checkup-items">
+                    <caption>반려동물 건강검진 항목 (강아지/고양이 공통)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">검진 항목</th>
+                            <th scope="col">1-6세</th>
+                            <th scope="col">7-10세</th>
+                            <th scope="col">11세 이상</th>
+                            <th scope="col">설명</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>신체검진</strong></td>
+                            <td class="check">✓</td>
+                            <td class="check">✓</td>
+                            <td class="check">✓</td>
+                            <td>청진, 촉진, 안과·이과·치과 검진</td>
+                        </tr>
+                        <tr>
+                            <td><strong>혈액검사</strong></td>
+                            <td class="baseline">기본</td>
+                            <td class="recommended">권장</td>
+                            <td class="check">✓</td>
+                            <td>완전혈구검사, 혈청화학검사</td>
+                        </tr>
+                        <tr>
+                            <td><strong>소변검사</strong></td>
+                            <td class="baseline">기본</td>
+                            <td class="recommended">권장</td>
+                            <td class="check">✓</td>
+                            <td>요로감염, 당뇨병, 신질환 확인</td>
+                        </tr>
+                        <tr>
+                            <td><strong>혈압측정</strong></td>
+                            <td></td>
+                            <td class="recommended">권장</td>
+                            <td class="check">✓</td>
+                            <td>고혈압 조기 발견</td>
+                        </tr>
+                        <tr>
+                            <td><strong>X-ray 검사</strong></td>
+                            <td></td>
+                            <td class="recommended">권장</td>
+                            <td class="check">✓</td>
+                            <td>관절질환, 심장질환 평가</td>
+                        </tr>
+                        <tr>
+                            <td><strong>초음파 검사</strong></td>
+                            <td></td>
+                            <td class="recommended">권장</td>
+                            <td class="check">✓</td>
+                            <td>내장기관 정밀 검사</td>
+                        </tr>
+                        <tr>
+                            <td><strong>심전도(ECG)</strong></td>
+                            <td></td>
+                            <td class="recommended">권장</td>
+                            <td class="check">✓</td>
+                            <td>심장질환 스크리닝</td>
+                        </tr>
+                        <tr>
+                            <td><strong>안압측정</strong></td>
+                            <td></td>
+                            <td class="recommended">권장</td>
+                            <td class="check">✓</td>
+                            <td>녹내장 조기 발견</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="info-box">
+                    <strong>맞춤형 검진:</strong> 특정 견종/묘종의 유전질환(예: 중형견의 고관절이형성증) 또는 기존 질환이 있는 경우 추가 검진이 필요할 수 있습니다.
+                </div>
+            </article>
+
+            <!-- 검진 전 준비 -->
+            <article class="subsection">
+                <h3>건강검진 전 준비사항</h3>
+                <ul class="preparation-list">
+                    <li><strong>사전 예약:</strong> 정확한 검진을 위해 미리 예약하는 것이 좋습니다</li>
+                    <li><strong>금식:</strong> 혈액검사가 포함된 경우 8시간 이상 금식이 필요할 수 있습니다</li>
+                    <li><strong>소변 샘플:</strong> 소변검사가 예정된 경우 신선한 소변을 지참하세요</li>
+                    <li><strong>과거 의료 기록:</strong> 기존 질환이나 복용 중인 약물 정보를 준비하세요</li>
+                    <li><strong>건강 문제 기록:</strong> 최근 식욕, 음수량, 배변 변화 등을 기록해오세요</li>
+                    <li><strong>이동 준비:</strong> 스트레스를 최소화하기 위해 익숙한 크레이트나 캐리어를 사용하세요</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- 식이 및 영양 관리 섹션 -->
+        <section id="nutrition" class="content-section">
+            <h2>식이 및 영양 관리</h2>
+            <p class="section-intro">적절한 영양 관리는 반려동물의 건강한 성장과 질병 예방의 기본입니다. 연령별 식이 가이드를 제공합니다.</p>
+
+            <!-- 연령별 사료 추천 -->
+            <article class="subsection">
+                <h3>연령별 사료 선택 가이드</h3>
+
+                <div class="nutrition-cards">
+                    <div class="nutrition-card">
+                        <h4>강아지 (자견기, 0-12개월)</h4>
+                        <ul class="features-list">
+                            <li>고단백질 함유 (22-32%)</li>
+                            <li>칼슘과 인 비율 균형 (1.2:1)</li>
+                            <li>DHA 함유 (뇌 발달)</li>
+                            <li>소화하기 쉬운 형태</li>
+                            <li>1일 3-4회 급식 권장</li>
+                        </ul>
+                        <p class="note">성장 과정에서 충분한 영양이 필수적입니다. 대형견은 특별히 설계된 자견용 사료 선택이 필요합니다.</p>
+                    </div>
+
+                    <div class="nutrition-card">
+                        <h4>성견 (1-7세)</h4>
+                        <ul class="features-list">
+                            <li>균형잡힌 단백질 (18-25%)</li>
+                            <li>적절한 지방 함유</li>
+                            <li>소화 건강 지원</li>
+                            <li>항산화 성분 함유</li>
+                            <li>1일 1-2회 급식 권장</li>
+                        </ul>
+                        <p class="note">활동량과 체중에 맞게 사료량을 조절하여 비만 예방이 중요합니다.</p>
+                    </div>
+
+                    <div class="nutrition-card highlight">
+                        <h4>시니어 반려동물 (7세 이상)</h4>
+                        <ul class="features-list">
+                            <li>저칼로리 (노화로 인한 신진대사 감소)</li>
+                            <li>관절 건강 성분 (글루코사민, 콘드로이틴)</li>
+                            <li>인지력 지원 (항산화, DHA)</li>
+                            <li>신장 건강 관리 (저나트륨, 적절한 단백질)</li>
+                            <li>1일 2-3회 소량 급식 권장</li>
+                        </ul>
+                        <p class="note">노령견은 특별한 건강 상태에 맞춘 처방식 사료가 도움될 수 있습니다.</p>
+                    </div>
+
+                    <div class="nutrition-card">
+                        <h4>고양이 (일반)</h4>
+                        <ul class="features-list">
+                            <li>고단백질 (최소 26%)</li>
+                            <li>타우린 필수 함유</li>
+                            <li>낮은 탄수화물</li>
+                            <li>습식/건식 사료 혼합 권장</li>
+                            <li>수분 섭취 증가 필요</li>
+                        </ul>
+                        <p class="note">고양이는 육식동물이므로 고단백질 식단이 필수적입니다. 충분한 수분 섭취가 건강 유지의 핵심입니다.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 식이 조절 팁 -->
+            <article class="subsection">
+                <h3>건강한 식이 조절 팁</h3>
+
+                <div class="tips-container">
+                    <div class="tip-item">
+                        <h4>💧 수분 섭취 관리</h4>
+                        <p><strong>강아지:</strong> 체중 1kg당 일일 50-70ml의 물이 필요합니다. 항상 신선한 물을 제공하세요.</p>
+                        <p><strong>고양이:</strong> 식수량이 적은 경향이 있으므로, 분수대 설치나 습식 사료 제공으로 수분 섭취를 늘리세요.</p>
+                    </div>
+
+                    <div class="tip-item">
+                        <h4>⚖️ 비만 관리</h4>
+                        <ul>
+                            <li>일일 칼로리 섭취량을 계산하여 관리하세요</li>
+                            <li>간식은 일일 칼로리의 10% 이하로 제한하세요</li>
+                            <li>주 2-3회 이상 운동으로 건강한 체중 유지</li>
+                            <li>정기적인 체중 측정으로 변화 추적</li>
+                        </ul>
+                    </div>
+
+                    <div class="tip-item">
+                        <h4>🚫 피해야 할 음식</h4>
+                        <p class="warning-text"><strong>강아지:</strong> 초콜릿, 포도/건포도, 양파/마늘, 자일리톨 함유 식품, 아보카도, 견과류(마카다미아)</p>
+                        <p class="warning-text"><strong>고양이:</strong> 양파/마늘, 포도/건포도, 초콜릿, 생 달걀, 생 생선 (티아미나제 함유)</p>
+                    </div>
+
+                    <div class="tip-item">
+                        <h4>🥗 우리 음식 나누기</h4>
+                        <p>반려동물과 안전하게 음식을 나눌 수 있는 예시:</p>
+                        <ul>
+                            <li>삶은 닭가슴살 (양념 제외)</li>
+                            <li>삶은 달걀</li>
+                            <li>삶은 당근</li>
+                            <li>삶은 호박</li>
+                            <li>삶은 흰쌀</li>
+                            <li>블루베리, 딸기 (소량)</li>
+                        </ul>
+                        <p class="note">항상 양념과 자극적인 식재료를 제거하고, 소량부터 시작하세요.</p>
+                    </div>
+
+                    <div class="tip-item">
+                        <h4>🍽️ 식이 전환 팁</h4>
+                        <ul>
+                            <li>기존 사료 70% + 새로운 사료 30%부터 시작</li>
+                            <li>5-7일에 걸쳐 점진적으로 전환</li>
+                            <li>소화 불편이나 구토 증상 관찰</li>
+                            <li>급격한 변화는 소화기 장애 유발 가능</li>
+                        </ul>
+                    </div>
+
+                    <div class="tip-item">
+                        <h4>💊 특수 식이 요구</h4>
+                        <p>다음의 경우 처방식 사료 상담이 필요합니다:</p>
+                        <ul>
+                            <li>당뇨병, 신장질환, 심장질환</li>
+                            <li>음식 알레르기 또는 불내증</li>
+                            <li>소화기 질환</li>
+                            <li>간질환, 비뇨기질환</li>
+                        </ul>
+                        <p class="note">수의사와 상담하여 개별 맞춤식이를 계획하세요.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 간식 선택 가이드 -->
+            <article class="subsection highlight-box">
+                <h3>건강한 간식 선택 가이드</h3>
+                <table class="snack-guide">
+                    <thead>
+                        <tr>
+                            <th scope="col">간식 종류</th>
+                            <th scope="col">권장 대상</th>
+                            <th scope="col">주의사항</th>
+                            <th scope="col">제공 방법</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>치아 클렌징 스틱</td>
+                            <td>전 연령</td>
+                            <td>무리하게 씹지 않도록 감시</td>
+                            <td>주 2-3회, 식후 제공</td>
+                        </tr>
+                        <tr>
+                            <td>육포/구워진 육류</td>
+                            <td>성견/고양이</td>
+                            <td>첨가물 최소화 제품 선택</td>
+                            <td>일일 칼로리 계산에 포함</td>
+                        </tr>
+                        <tr>
+                            <td>과일 (딸기, 수박)</td>
+                            <td>강아지</td>
+                            <td>포도/건포도 제외, 소량만</td>
+                            <td>비만견은 제한</td>
+                        </tr>
+                        <tr>
+                            <td>요거트</td>
+                            <td>강아지</td>
+                            <td>무가당 제품 선택</td>
+                            <td>유당불내증 시 피하기</td>
+                        </tr>
+                        <tr>
+                            <td>당근</td>
+                            <td>강아지</td>
+                            <td>질식 위험 주의</td>
+                            <td>시원하게 제공하면 잇몸 진정</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+        </section>
+
+        <!-- 계절별 건강관리 섹션 -->
+        <section id="seasonal-care" class="content-section">
+            <h2>계절별 건강관리</h2>
+            <p class="section-intro">계절 변화에 따라 반려동물이 직면하는 건강 위험이 달라집니다. 각 계절별 주의사항과 관리 방법을 소개합니다.</p>
+
+            <!-- 봄 -->
+            <article class="subsection seasonal">
+                <h3>🌸 봄 (3-5월)</h3>
+                <h4>주요 건강 위험</h4>
+                <ul class="health-risks">
+                    <li><strong>꽃가루 알레르기:</strong> 재채기, 눈물, 가려움증 증상 주의</li>
+                    <li><strong>진드기/벼룩 증가:</strong> 외부 활동 시 기생충 감염 위험 증가</li>
+                    <li><strong>소화기 장애:</strong> 변화된 음식, 풀 섭취로 인한 장염</li>
+                </ul>
+
+                <h4>관리 방법</h4>
+                <ul class="management-tips">
+                    <li>정기적인 외부 기생충 예방약 (월 1회 투여)</li>
+                    <li>산책 후 발과 피부 세정</li>
+                    <li>알레르기 증상 발생 시 즉시 병원 방문</li>
+                    <li>실내 습도 조절 (50-60%)</li>
+                    <li>신선한 물과 습식 사료로 수분 충분 공급</li>
+                </ul>
+            </article>
+
+            <!-- 여름 -->
+            <article class="subsection seasonal highlight">
+                <h3>☀️ 여름 (6-8월)</h3>
+                <h4>주요 건강 위험</h4>
+                <ul class="health-risks">
+                    <li><strong>열사병 (Heat Stroke):</strong> 고온에서 신체 체온 조절 능력 저하</li>
+                    <li><strong>탈진:</strong> 과도한 활동 시 에너지 소모</li>
+                    <li><strong>피부질환:</strong> 습한 환경에서 곰팡이/세균 감염 증가</li>
+                    <li><strong>귀염증:</strong> 높은 습도로 인한 외이도염</li>
+                </ul>
+
+                <h4>열사병 응급 대처법</h4>
+                <div class="emergency-guide">
+                    <p><strong>열사병 증상:</strong></p>
+                    <ul>
+                        <li>과도한 헐떡임 (시간당 300회 이상)</li>
+                        <li>무기력함, 쓰러짐</li>
+                        <li>유연성 상실, 운동 능력 감소</li>
+                        <li>구토, 경련</li>
+                        <li>안구 충혈, 혀가 창백해짐</li>
+                    </ul>
+
+                    <p><strong>응급 처치:</strong></p>
+                    <ol>
+                        <li>즉시 시원한 장소로 이동</li>
+                        <li>미온수로 천천히 목과 사지를 적시기 (찬물은 혈관 수축)</li>
+                        <li>선풍기로 공기 순환</li>
+                        <li>소량의 찬 물을 입에 적시기 (과음 금지)</li>
+                        <li><strong>빠르게 병원으로 이동</strong> - 생명 위험!</li>
+                    </ol>
+                </div>
+
+                <h4>여름 관리 방법</h4>
+                <ul class="management-tips">
+                    <li>산책은 아침 (6-8시) 또는 저녁 (19-21시)에 제한</li>
+                    <li>실외 활동 제한, 실내에서 놀이</li>
+                    <li>충분한 신선한 물 항상 제공</li>
+                    <li>에어컨/선풍기로 실내 온도 관리 (22-25℃)</li>
+                    <li>차 안에 절대 혼자 두지 않기</li>
+                    <li>이빨과 발을 정기적으로 체크</li>
+                    <li>가벼운 털깎기 (단, 피부 보호를 위해 과도하게 깎지 않기)</li>
+                </ul>
+            </article>
+
+            <!-- 가을 -->
+            <article class="subsection seasonal">
+                <h3>🍂 가을 (9-11월)</h3>
+                <h4>주요 건강 위험</h4>
+                <ul class="health-risks">
+                    <li><strong>기생충 재감염:</strong> 가을은 기생충 감염 2차 피크</li>
+                    <li><strong>호흡기 질환:</strong> 일교차로 인한 감기, 기침</li>
+                    <li><strong>피부 건조증:</strong> 습도 저하로 피부 가려움증 증가</li>
+                </ul>
+
+                <h4>관리 방법</h4>
+                <ul class="management-tips">
+                    <li>외부 기생충 예방약 재투여</li>
+                    <li>실내 습도 유지 (40-50%), 가습기 사용</li>
+                    <li>피부 보습 사료 (오메가-3) 증가</li>
+                    <li>체온 유지를 위한 적절한 보온 의류 준비</li>
+                    <li>일교차가 큰 날씨에 외출 시 가볍게 여러 겹으로 입히기</li>
+                </ul>
+            </article>
+
+            <!-- 겨울 -->
+            <article class="subsection seasonal">
+                <h3>❄️ 겨울 (12-2월)</h3>
+                <h4>주요 건강 위험</h4>
+                <ul class="health-risks">
+                    <li><strong>관절염 악화:</strong> 저온으로 근육 긴장 및 관절 통증 증가</li>
+                    <li><strong>저체온증:</strong> 영하의 날씨에서 체온 저하</li>
+                    <li><strong>동상:</strong> 발, 귀, 꼬리 끝 위험</li>
+                    <li><strong>건성증:</strong> 건조한 공기로 피부 가려움증</li>
+                </ul>
+
+                <h4>겨울 관절 관리</h4>
+                <div class="joint-care-guide">
+                    <p><strong>관절 건강 지원:</strong></p>
+                    <ul>
+                        <li>글루코사민/콘드로이틴 보충제 복용</li>
+                        <li>따뜻한 사료/물 제공 (소화 촉진)</li>
+                        <li>가벼운 실내 운동으로 근육 유지</li>
+                        <li>부드러운 침구와 방석으로 관절 부담 감소</li>
+                        <li>따뜻한 찜질로 근육 이완</li>
+                    </ul>
+
+                    <p><strong>통증 신호:</strong> 뒷다리 절뚝거림, 일어나기 어려움, 계단 거부, 운동 후 경직 - 즉시 병원 방문</p>
+                </div>
+
+                <h4>겨울 관리 방법</h4>
+                <ul class="management-tips">
+                    <li>야외 활동은 따뜻한 시간대에만 (11-14시)</li>
+                    <li>산책 시 보온 의류 착용</li>
+                    <li>발바닥 제설염(염화칼슘) 접촉 주의 - 산책 후 발 세정</li>
+                    <li>실내 난방으로 쾌적한 온도 유지 (20-22℃)</li>
+                    <li>실내 습도 40-50% 유지</li>
+                    <li>겨울 외출 시 신발/부츠 사용 고려</li>
+                    <li>영양가 있는 음식으로 면역력 강화</li>
+                </ul>
+            </article>
+
+            <!-- 계절별 예방접종 -->
+            <article class="subsection highlight-box">
+                <h3>계절별 정기검진 일정</h3>
+                <p>계절 변화에 앞서 예방 조치를 위한 수의사 상담을 권장합니다:</p>
+                <ul class="seasonal-checkup">
+                    <li><strong>봄 (3월):</strong> 기생충 예방약 시작, 알레르기 관리 상담</li>
+                    <li><strong>여름 (6월):</strong> 열사병 예방, 피부 건강 체크</li>
+                    <li><strong>가을 (9월):</strong> 기생충 재감염 확인, 환절기 질환 예방</li>
+                    <li><strong>겨울 (12월):</strong> 관절 건강 평가, 면역력 강화 계획</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- 신규 입양 가이드 섹션 -->
+        <section id="new-pet-guide" class="content-section">
+            <h2>신규 입양 가이드</h2>
+            <p class="section-intro">새로운 가족 구성원을 맞이할 때 필요한 준비사항과 적응 과정을 단계별로 안내합니다.</p>
+
+            <!-- 입양 전 준비 -->
+            <article class="subsection">
+                <h3>입양 전 필수 준비물</h3>
+                <p>반려동물을 맞이하기 위한 기본적인 물품들을 미리 준비하세요.</p>
+
+                <div class="checklist-grid">
+                    <div class="checklist-category">
+                        <h4>🏠 거주 공간</h4>
+                        <ul>
+                            <li>크레이트/하우스</li>
+                            <li>침구류 및 방석</li>
+                            <li>매트리스 패드</li>
+                            <li>안전한 울타리 (필요시)</li>
+                        </ul>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h4>🍽️ 식기 및 사료</h4>
+                        <ul>
+                            <li>물/사료 그릇 (스테인리스/세라믹)</li>
+                            <li>사료 보관 용기</li>
+                            <li>입양처에서 제공한 기존 사료</li>
+                            <li>신선한 물 공급 시스템</li>
+                        </ul>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h4>🧹 위생 용품</h4>
+                        <ul>
+                            <li>배변 훈련 패드</li>
+                            <li>화장실 (고양이)</li>
+                            <li>배설물 수거 봉지</li>
+                            <li>세제/소독제</li>
+                        </ul>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h4>🎾 장난감 및 운동용품</h4>
+                        <ul>
+                            <li>씹을 수 있는 장난감</li>
+                            <li>상호작용 장난감</li>
+                            <li>목줄/가슴줄 (강아지)</li>
+                            <li>이동용 캐리어</li>
+                        </ul>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h4>💇 그루밍 용품</h4>
+                        <ul>
+                            <li>빗/브러시</li>
+                            <li>손톱깎이</li>
+                            <li>귀 청소용품</li>
+                            <li>반려동물용 샴푸</li>
+                        </ul>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h4>📋 의료 용품</h4>
+                        <ul>
+                            <li>응급 처치 키트</li>
+                            <li>체온계</li>
+                            <li>예방약 보관 공간</li>
+                            <li>수의사 연락처 기록</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 입양 후 초기 관리 -->
+            <article class="subsection">
+                <h3>입양 후 초기 관리 (첫 2주)</h3>
+                <p>새로운 환경으로의 적응을 돕기 위한 단계별 가이드입니다.</p>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker">1-3일</div>
+                        <h4>응축 기간 (Adjustment Period)</h4>
+                        <ul>
+                            <li>조용한 공간 제공 - 침실이나 한 방으로 제한</li>
+                            <li>충분한 휴식 제공</li>
+                            <li>가족 모두가 급하게 접근하지 않기</li>
+                            <li>기존 냄새를 유지한 침구 사용</li>
+                            <li>스트레스로 인한 소화 불편 주의</li>
+                            <li>아이가 있는 가정: 조용한 환경 특히 중요</li>
+                        </ul>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">4-7일</div>
+                        <h4>탐색 단계</h4>
+                        <ul>
+                            <li>안전한 환경 확인 후 활동 반경 확대</li>
+                            <li>한 번에 한 방씩 소개</li>
+                            <li>음식과 물의 위치 숙지</li>
+                            <li>화장실/배변 훈련 시작</li>
+                            <li>기본 명령어 교육 시작 (강아지)</li>
+                            <li>일관된 일과표 수립</li>
+                        </ul>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">8-14일</div>
+                        <h4>적응 단계</h4>
+                        <ul>
+                            <li>가정 전체 환경 소개 완료</li>
+                            <li>가족 구성원들과 친화 시간 증가</li>
+                            <li>실외 산책 시작 (예방접종 확인 후)</li>
+                            <li>기본 훈련 지속</li>
+                            <li>정기적인 수유 시간 설정</li>
+                            <li>초기 수의사 검진 예약 준비</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 입양 후 수의사 방문 -->
+            <article class="subsection highlight-box">
+                <h3>첫 수의사 방문 (입양 후 1주 이내)</h3>
+                <p>새로운 반려동물의 건강 상태를 정확히 파악하기 위한 초기 검진이 중요합니다.</p>
+
+                <div class="vet-visit-checklist">
+                    <h4>검진 항목</h4>
+                    <ul class="check-items">
+                        <li>전반적인 신체검진</li>
+                        <li>예방접종 기록 확인</li>
+                        <li>기생충 검사</li>
+                        <li>마이크로칩 정보 확인 및 등록</li>
+                        <li>치과 상태 평가</li>
+                        <li>귀 및 눈 상태 확인</li>
+                    </ul>
+
+                    <h4>준비할 문서</h4>
+                    <ul class="check-items">
+                        <li>입양 서류/예방접종 증명서</li>
+                        <li>의료 기록 (있는 경우)</li>
+                        <li>식이 정보 및 최근 대변 상태</li>
+                        <li>마이크로칩 정보</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- 배변 훈련 -->
+            <article class="subsection">
+                <h3>배변 훈련 및 관리</h3>
+
+                <div class="training-guide">
+                    <h4>강아지 배변 훈련</h4>
+                    <ul class="training-steps">
+                        <li><strong>일정 수립:</strong> 아침, 식후 15-30분, 저녁 (하루 4-6회)</li>
+                        <li><strong>장소 지정:</strong> 항상 같은 장소에서 배변하도록 유도</li>
+                        <li><strong>신호 인식:</strong> 배변 전 신호 (스니핑, 원을 그리기) 감시</li>
+                        <li><strong>칭찬 보상:</strong> 성공 시 즉시 칭찬과 간식 제공</li>
+                        <li><strong>사고 처리:</strong> 사고가 났을 때 혼내지 말고, 특별한 어조로 안됨을 알리기</li>
+                        <li><strong>패드 사용:</strong> 훈련 패드를 지정된 위치에 두고 점차 바깥쪽으로 이동</li>
+                        <li><strong>인내심:</strong> 완전한 훈련까지 3-6개월 필요</li>
+                    </ul>
+
+                    <h4>고양이 화장실 훈련</h4>
+                    <ul class="training-steps">
+                        <li><strong>위치 선택:</strong> 조용하고 먹는 공간과 떨어진 곳</li>
+                        <li><strong>화장실 수:</strong> 고양이 수 + 1 (예: 1마리면 2개)</li>
+                        <li><strong>자동 감지:</strong> 배변 신호 (밖으로 나감, 냄새 맡기) 감시</li>
+                        <li><strong>배변 후 칭찬:</strong> 성공 시 조용히 칭찬</li>
+                        <li><strong>정기 청소:</strong> 하루 1-2회 배설물 제거, 주 1회 모래 교체</li>
+                        <li><strong>문제 해결:</strong> 배변 외 장소 배변 시 스트레스 요인 확인</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- 사회화 및 행동 -->
+            <article class="subsection">
+                <h3>사회화 및 기본 행동 교육</h3>
+
+                <h4>사회화 (Socialization)</h4>
+                <p><strong>목표:</strong> 다양한 사람, 환경, 자극에 긍정적 경험 제공</p>
+                <ul class="socialization-tips">
+                    <li>강아지: 생후 3-14주가 중요한 시기 (입양 후 빠르게 실행)</li>
+                    <li>다양한 사람 만나기 (어린이, 어른, 노인)</li>
+                    <li>다양한 환경 경험 (공원, 도시, 시골)</li>
+                    <li>다양한 소리 노출 (자동차, 청소기, 음악)</li>
+                    <li>다른 동물과의 접촉 (필요시 중성화된 개, 고양이)</li>
+                    <li>긍정적 경험과 보상 제공</li>
+                </ul>
+
+                <h4>기본 명령어 교육 (강아지)</h4>
+                <ul class="command-training">
+                    <li><strong>앉아 (Sit):</strong> 기초 명령어, 다른 교육의 기초</li>
+                    <li><strong>기다려 (Stay):</strong> 안전을 위한 필수 명령어</li>
+                    <li><strong>내려와 (Down):</strong> 진정과 복종</li>
+                    <li><strong>따라와 (Come):</strong> 회수 명령어, 산책 중 안전</li>
+                    <li><strong>목줄 걷기 (Heel):</strong> 산책 시 예절</li>
+                    <li><strong>놓아 (Drop/Leave):</strong> 위험한 물체 제거</li>
+                </ul>
+
+                <div class="info-box">
+                    <strong>훈련 팁:</strong> 짧은 세션 (5-10분), 긍정적 강화, 일관성 유지, 전문가 도움 (필요시)
+                </div>
+            </article>
+
+            <!-- 식이 전환 -->
+            <article class="subsection">
+                <h3>기존 식단에서 새로운 식단으로 전환</h3>
+                <p>소화 불편을 최소화하기 위한 단계적 전환 가이드:</p>
+
+                <div class="diet-transition-schedule">
+                    <div class="transition-day">
+                        <strong>1-2일:</strong> 기존 사료 75% + 새 사료 25%
+                    </div>
+                    <div class="transition-day">
+                        <strong>3-4일:</strong> 기존 사료 50% + 새 사료 50%
+                    </div>
+                    <div class="transition-day">
+                        <strong>5-6일:</strong> 기존 사료 25% + 새 사료 75%
+                    </div>
+                    <div class="transition-day">
+                        <strong>7일 이후:</strong> 새 사료 100%
+                    </div>
+                </div>
+
+                <div class="info-box warning">
+                    <strong>주의:</strong> 구토나 설사 증상이 나타나면 기존 사료로 돌아가고 더 천천히 진행하세요.
+                </div>
+            </article>
+
+            <!-- 입양 후 일반적인 질문 -->
+            <article class="subsection highlight-box">
+                <h3>자주 묻는 질문 (FAQ)</h3>
+
+                <div class="faq-items">
+                    <div class="faq-item">
+                        <h4>Q: 입양 후 얼마나 지나면 다른 반려동물과 만나도 되나요?</h4>
+                        <p>A: 최소 2-4주 후 기본 검진과 예방접종을 마친 후 만나세요. 처음에는 중립적인 장소에서 만나는 것이 좋습니다.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>Q: 처음 며칠간 울음이 많으면 어떻게 해야 하나요?</h4>
+                        <p>A: 스트레스 반응으로 정상입니다. 무시하되 안전과 안정을 제공하고, 필요시 천사의 음악이나 펫 페로몬 디퓨저 사용을 고려하세요.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>Q: 외출할 때 혼자 두어도 되나요?</h4>
+                        <p>A: 처음 몇 주는 가능한 함께 시간을 보내세요. 점진적으로 혼자 있는 시간을 늘려가되, 처음에는 15-30분 정도로 시작하세요.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>Q: 신경과민하거나 공격적인 행동을 보이면?</h4>
+                        <p>A: 수의사 상담 후 동물행동 전문가 도움을 받으세요. 두려움에서 비롯된 행동일 수 있으며 전문가 지도로 개선 가능합니다.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>Q: 입양 서류와 마이크로칩 등록은 언제 해야 하나요?</h4>
+                        <p>A: 입양 직후 마이크로칩을 확인하고, 초기 수의사 방문 시 정보를 등록하세요. 이는 분실 시 찾을 수 있는 유일한 수단입니다.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- CTA 섹션 -->
+        <section class="cta-section">
+            <h2>반려동물 건강 관리, 원헬스에서 시작하세요</h2>
+            <p>더 자세한 상담이 필요하신가요? 전문 수의사가 항상 준비되어 있습니다.</p>
+            <div class="cta-buttons">
+                <a href="tel:052-247-7975" class="cta-button primary">전화로 상담하기</a>
+                <a href="hospital.html" class="cta-button secondary">병원 방문 예약</a>
+            </div>
+            <div class="contact-info">
+                <p><strong>원헬스동물의료센터</strong></p>
+                <p>📍 울산광역시 남구 북부순환도로 23 경민빌딩 1층</p>
+                <p>☎ 052-247-7975</p>
+                <p>🕐 진료 시간은 병원 안내 페이지를 참조하세요</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>원헬스동물의료센터</h3>
+                <p>울산광역시 남구 북부순환도로 23 경민빌딩 1층</p>
+                <p>전화: 052-247-7975</p>
+            </div>
+            <div class="footer-section">
+                <h3>빠른 링크</h3>
+                <ul>
+                    <li><a href="../index.html">홈</a></li>
+                    <li><a href="hospital.html">병원 안내</a></li>
+                    <li><a href="pet-health.html">반려동물정보</a></li>
+                    <li><a href="cases.html">진료케이스</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>정보</h3>
+                <ul>
+                    <li><a href="#">개인정보 처리방침</a></li>
+                    <li><a href="#">서비스 약관</a></li>
+                    <li><a href="#">문의하기</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 원헬스동물의료센터. 모든 권리 보유.</p>
+        </div>
+    </footer>
+
+    <style>
+        /* Additional page-specific styles */
+        .page-header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            margin-bottom: 40px;
+            border-radius: 8px;
+        }
+
+        .page-header h1 {
+            font-size: 2.5em;
+            margin: 0 0 10px 0;
+        }
+
+        .subtitle {
+            font-size: 1.1em;
+            font-weight: 300;
+        }
+
+        .table-of-contents {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+        }
+
+        .toc-list {
+            list-style: none;
+            padding: 0;
+            column-count: 2;
+            gap: 20px;
+        }
+
+        .toc-list li {
+            margin-bottom: 10px;
+        }
+
+        .toc-list a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .toc-list a:hover {
+            text-decoration: underline;
+        }
+
+        .content-section {
+            margin-bottom: 60px;
+        }
+
+        .content-section h2 {
+            font-size: 2em;
+            color: #333;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .section-intro {
+            font-size: 1.1em;
+            color: #555;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+
+        .subsection {
+            margin-bottom: 40px;
+        }
+
+        .subsection h3 {
+            font-size: 1.5em;
+            color: #667eea;
+            margin-bottom: 15px;
+            margin-top: 25px;
+        }
+
+        .subsection h4 {
+            font-size: 1.1em;
+            color: #333;
+            margin-top: 20px;
+            margin-bottom: 15px;
+        }
+
+        /* Tables */
+        .vaccine-schedule,
+        .checkup-items,
+        .snack-guide {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        table caption {
+            padding: 15px;
+            background: #667eea;
+            color: white;
+            font-weight: 600;
+            text-align: left;
+        }
+
+        table thead {
+            background: #f0f0f0;
+        }
+
+        table th {
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: 600;
+            color: #333;
+            border-bottom: 2px solid #ddd;
+        }
+
+        table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        table tbody tr:hover {
+            background: #f9f9f9;
+        }
+
+        table .check {
+            color: #27ae60;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        table .baseline {
+            background: #e8f4f8;
+            text-align: center;
+        }
+
+        table .recommended {
+            background: #fff4e6;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        /* Info boxes */
+        .info-box {
+            padding: 20px;
+            border-left: 4px solid #667eea;
+            background: #f0f4ff;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .info-box.warning {
+            border-left-color: #e74c3c;
+            background: #fdf0f0;
+        }
+
+        .info-box strong {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .highlight-box {
+            background: #fff9e6;
+            padding: 25px;
+            border-left: 4px solid #f39c12;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        /* Cards and grids */
+        .nutrition-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .nutrition-card {
+            padding: 20px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            background: white;
+            transition: all 0.3s ease;
+        }
+
+        .nutrition-card:hover {
+            border-color: #667eea;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+        }
+
+        .nutrition-card.highlight {
+            background: #fff9e6;
+            border-color: #f39c12;
+        }
+
+        .nutrition-card h4 {
+            color: #667eea;
+            margin-top: 0;
+        }
+
+        .nutrition-card .note {
+            font-size: 0.9em;
+            color: #666;
+            font-style: italic;
+            margin-top: 15px;
+        }
+
+        /* Tips container */
+        .tips-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .tip-item {
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .tip-item h4 {
+            color: #667eea;
+            margin-top: 0;
+        }
+
+        .warning-text {
+            color: #e74c3c;
+            font-weight: 500;
+            margin: 10px 0;
+        }
+
+        /* Seasonal sections */
+        .seasonal {
+            background: #f0f4ff;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #667eea;
+        }
+
+        .seasonal.highlight {
+            background: #ffe6e6;
+            border-left-color: #e74c3c;
+        }
+
+        .health-risks {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .health-risks li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+        }
+
+        .health-risks li:last-child {
+            border-bottom: none;
+        }
+
+        .health-risks strong {
+            color: #667eea;
+        }
+
+        .management-tips {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .management-tips li {
+            padding: 8px 0 8px 25px;
+            position: relative;
+        }
+
+        .management-tips li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        /* Emergency guide */
+        .emergency-guide {
+            background: #fdf0f0;
+            border: 2px solid #e74c3c;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .emergency-guide p {
+            margin: 10px 0;
+        }
+
+        .emergency-guide ol {
+            margin: 15px 0;
+        }
+
+        .emergency-guide li {
+            margin: 8px 0;
+            font-weight: 500;
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .timeline-item {
+            margin-bottom: 30px;
+            padding-left: 40px;
+            position: relative;
+        }
+
+        .timeline-marker {
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: #667eea;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9em;
+        }
+
+        .timeline-item h4 {
+            color: #667eea;
+            margin: 0 0 15px 0;
+        }
+
+        /* Checklist grid */
+        .checklist-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .checklist-category {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 3px solid #667eea;
+        }
+
+        .checklist-category h4 {
+            color: #667eea;
+            margin-top: 0;
+            font-size: 1em;
+        }
+
+        .checklist-category ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+        }
+
+        .checklist-category li {
+            padding: 5px 0;
+            font-size: 0.95em;
+        }
+
+        .checklist-category li:before {
+            content: "✓ ";
+            color: #27ae60;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        /* Training guide */
+        .training-steps {
+            list-style: none;
+            padding: 0;
+            counter-reset: step-counter;
+        }
+
+        .training-steps li {
+            padding: 12px 15px;
+            margin: 8px 0;
+            background: #f8f9fa;
+            border-left: 3px solid #667eea;
+            counter-increment: step-counter;
+        }
+
+        .training-steps li:before {
+            content: counter(step-counter) ". ";
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        /* Diet transition */
+        .diet-transition-schedule {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .transition-day {
+            background: #667eea;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        /* FAQ */
+        .faq-items {
+            display: grid;
+            gap: 15px;
+        }
+
+        .faq-item {
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .faq-item h4 {
+            color: #667eea;
+            margin: 0 0 10px 0;
+        }
+
+        .faq-item p {
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Checkup schedule */
+        .checkup-schedule {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .age-group {
+            padding: 20px;
+            background: white;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .age-group:hover {
+            border-color: #667eea;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+        }
+
+        .age-group.highlight {
+            background: #fff9e6;
+            border-color: #f39c12;
+        }
+
+        .schedule-info {
+            font-size: 1.1em;
+            color: #667eea;
+            font-weight: 600;
+            margin: 10px 0 5px 0;
+        }
+
+        .schedule-desc {
+            color: #666;
+            margin: 0;
+        }
+
+        /* Benefits list */
+        .benefits-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .benefits-list li {
+            padding: 8px 0 8px 25px;
+            position: relative;
+        }
+
+        .benefits-list li:before {
+            content: "★";
+            position: absolute;
+            left: 0;
+            color: #f39c12;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 50px 30px;
+            text-align: center;
+            border-radius: 8px;
+            margin: 60px 0;
+        }
+
+        .cta-section h2 {
+            font-size: 2em;
+            margin: 0 0 15px 0;
+        }
+
+        .cta-section p {
+            font-size: 1.1em;
+            margin-bottom: 30px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button.primary {
+            background: white;
+            color: #667eea;
+        }
+
+        .cta-button.primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .cta-button.secondary {
+            background: rgba(255,255,255,0.3);
+            color: white;
+            border: 2px solid white;
+        }
+
+        .cta-button.secondary:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        .contact-info {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+        }
+
+        .contact-info p {
+            margin: 5px 0;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        .breadcrumb ul {
+            list-style: none;
+            display: flex;
+            padding: 0;
+            margin: 0;
+            gap: 5px;
+        }
+
+        .breadcrumb li:not(:last-child):after {
+            content: ">";
+            margin-left: 10px;
+            color: #999;
+        }
+
+        .breadcrumb a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 2em;
+            }
+
+            .toc-list {
+                column-count: 1;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .cta-button {
+                width: 100%;
+            }
+
+            table {
+                font-size: 0.9em;
+            }
+
+            table th, table td {
+                padding: 8px 10px;
+            }
+        }
+    </style>
+</body>
+</html>

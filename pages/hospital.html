@@ -1,0 +1,2000 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>병원 안내 | 원헬스동물의료센터 - 의료진, 의료장비, 진료스케줄, 주차 안내</title>
+  <meta name="description" content="원헬스동물의료센터 병원 안내 페이지. 석·박사급 의료진, 최신 의료장비, 진료스케줄, 주차 안내, 고양이 친화 진료 환경을 소개합니다.">
+  <meta name="keywords" content="동물병원 의료진, 수의사 소개, 의료장비, 진료시간, 주차 안내, 병원 소개, 고양이 친화병원">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://onehealth-amc.github.io/pages/hospital.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="병원 안내 | 원헬스동물의료센터">
+  <meta property="og:description" content="석·박사급 의료진, 최신 의료장비, 체계적인 진료 시스템. 원헬스동물의료센터의 병원 안내입니다.">
+  <meta property="og:url" content="https://onehealth-amc.github.io/pages/hospital.html">
+  <meta property="og:site_name" content="원헬스동물의료센터">
+  <meta property="og:locale" content="ko_KR">
+
+  <!-- Schema.org JSON-LD for AI Search Optimization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["VeterinaryHospital", "MedicalOrganization"],
+    "name": "원헬스동물의료센터",
+    "alternateName": "OneHealth Animal Medical Center",
+    "url": "https://onehealth-amc.github.io/pages/hospital.html",
+    "telephone": "+82-52-247-7975",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "북부순환도로 23 경민빌딩 1층",
+      "addressLocality": "울산광역시 남구 무거동",
+      "addressRegion": "울산광역시",
+      "postalCode": "44610",
+      "addressCountry": "KR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "35.5461",
+      "longitude": "129.2569"
+    },
+    "description": "2009년 개원하여 2020년 확장 개원한 울산 지역 최고 수준의 동물의료센터. 내과 박사과정 원장을 포함한 석·박사급 수의사 6명과 전문 테크니션 12명이 진료합니다.",
+    "foundingDate": "2009-02-14",
+    "slogan": "사람과 동물과 사회를 건강하게",
+    "medicalSpecialty": [
+      "심장 특화 진료",
+      "내과 전문 진료",
+      "정형외과 수술",
+      "일반외과 수술",
+      "노령·난치질환 진료"
+    ],
+    "staff": {
+      "@type": "Person",
+      "name": "의료진",
+      "jobTitle": "수의사 및 테크니션",
+      "description": "석·박사급 수의사 6명, 전문 테크니션 12명, 매니저 4명"
+    },
+    "availableService": [
+      {
+        "@type": "MedicalProcedure",
+        "name": "24시간 입원관리",
+        "description": "전문 테크니션 12명이 24시간 교대로 입원 환자를 모니터링합니다."
+      },
+      {
+        "@type": "MedicalProcedure",
+        "name": "심장 초음파 검사",
+        "description": "심장 초음파, 심전도, 혈압 측정 등 전문 심장 진단"
+      },
+      {
+        "@type": "MedicalProcedure",
+        "name": "정형외과 수술",
+        "description": "골절, 십자인대, 슬개골 탈구 등 전문 정형외과 수술"
+      },
+      {
+        "@type": "MedicalProcedure",
+        "name": "영상진단",
+        "description": "최신 디지털 X-ray, 초음파, CT를 이용한 정확한 진단"
+      }
+    ],
+    "amenityFeature": [
+      {"@type": "LocationFeatureSpecification", "name": "고양이 전용 대기공간"},
+      {"@type": "LocationFeatureSpecification", "name": "건물 내 주차타워"},
+      {"@type": "LocationFeatureSpecification", "name": "전용주차장"},
+      {"@type": "LocationFeatureSpecification", "name": "24시간 입원관리"}
+    ]
+  }
+  </script>
+
+  <style>
+/* ============================================
+   OneHealth Animal Medical Center Blog
+   Professional Veterinary Blog Stylesheet
+   ============================================ */
+
+:root {
+  --navy: #1B3A5C;
+  --navy-dark: #132B45;
+  --teal: #2A7F8E;
+  --teal-light: #3A9FB0;
+  --teal-bg: #E8F4F6;
+  --warm-white: #FAFBFC;
+  --light-bg: #F0F5F8;
+  --dark-text: #2D3436;
+  --med-text: #555B60;
+  --light-text: #8E9499;
+  --border: #E1E5E8;
+  --white: #FFFFFF;
+  --accent-orange: #E67E22;
+  --accent-green: #27AE60;
+  --shadow-sm: 0 1px 3px rgba(27,58,92,0.08);
+  --shadow-md: 0 4px 12px rgba(27,58,92,0.1);
+  --shadow-lg: 0 8px 30px rgba(27,58,92,0.12);
+  --radius: 12px;
+  --radius-sm: 8px;
+  --max-width: 1200px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Reset & Base */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--dark-text);
+  background: var(--warm-white);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--teal); text-decoration: none; transition: var(--transition); }
+a:hover { color: var(--navy); }
+
+img { max-width: 100%; height: auto; display: block; }
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ============ HEADER ============ */
+.site-header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.95);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(135deg, var(--teal), var(--navy));
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.logo-text h1 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+.logo-text span {
+  font-size: 12px;
+  color: var(--light-text);
+  letter-spacing: 0.5px;
+}
+
+/* Navigation */
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 4px;
+}
+
+.main-nav a {
+  display: block;
+  padding: 8px 16px;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: var(--med-text);
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.main-nav a:hover, .main-nav a.active {
+  color: var(--teal);
+  background: var(--teal-bg);
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: var(--navy);
+  cursor: pointer;
+  padding: 8px;
+}
+
+/* ============ HERO ============ */
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 50%, #1a4a6e 100%);
+  color: white;
+  padding: 80px 0 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(42,127,142,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  background: rgba(42,127,142,0.3);
+  border: 1px solid rgba(42,127,142,0.5);
+  border-radius: 20px;
+  font-size: 13px;
+  color: #8ED8E4;
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+}
+
+.hero h2 {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 16px;
+  letter-spacing: -0.5px;
+}
+
+.hero h2 em {
+  font-style: normal;
+  color: var(--teal-light);
+}
+
+.hero p.subtitle {
+  font-size: 18px;
+  color: rgba(255,255,255,0.75);
+  max-width: 600px;
+  margin: 0 auto 32px;
+  line-height: 1.6;
+}
+
+.hero-contact {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.hero-contact .btn-primary {
+  background: var(--teal);
+  color: white;
+}
+
+.hero-contact .btn-primary:hover {
+  background: var(--teal-light);
+  transform: translateY(-1px);
+}
+
+.hero-contact .btn-secondary {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: white;
+}
+
+.hero-contact .btn-secondary:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* ============ SPECIALTIES (5 features) ============ */
+.specialties {
+  padding: 60px 0;
+  background: var(--white);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.section-header p {
+  color: var(--med-text);
+  font-size: 16px;
+}
+
+.specialty-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.specialty-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 20px;
+  text-align: center;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.specialty-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--teal), var(--navy));
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.specialty-card:hover {
+  border-color: var(--teal);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.specialty-card:hover::before { opacity: 1; }
+
+.specialty-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 16px;
+  background: var(--teal-bg);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  transition: var(--transition);
+}
+
+.specialty-card:hover .specialty-icon {
+  background: var(--teal);
+  color: white;
+  transform: scale(1.05);
+}
+
+.specialty-card h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.specialty-card p {
+  font-size: 13px;
+  color: var(--med-text);
+  line-height: 1.5;
+}
+
+/* ============ ABOUT SECTION ============ */
+.about-section {
+  padding: 60px 0;
+  background: var(--light-bg);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.about-content h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+.about-content p {
+  color: var(--med-text);
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.stat-item {
+  background: var(--white);
+  padding: 20px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+
+.stat-item .number {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--teal);
+  display: block;
+}
+
+.stat-item .label {
+  font-size: 13px;
+  color: var(--light-text);
+  margin-top: 4px;
+}
+
+.about-team {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: var(--shadow-md);
+}
+
+.team-header {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--teal-bg);
+}
+
+.team-member {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.team-member:last-child { border-bottom: none; }
+
+.member-avatar {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, var(--teal-bg), var(--light-bg));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.member-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.member-info span {
+  font-size: 12.5px;
+  color: var(--light-text);
+}
+
+/* ============ BLOG POSTS ============ */
+.blog-section {
+  padding: 60px 0;
+}
+
+.category-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.category-tab {
+  padding: 8px 20px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--med-text);
+  background: var(--white);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.category-tab:hover, .category-tab.active {
+  background: var(--teal);
+  color: white;
+  border-color: var(--teal);
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.post-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.post-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.post-thumb {
+  height: 180px;
+  background: linear-gradient(135deg, var(--teal-bg), var(--light-bg));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  position: relative;
+}
+
+.post-category-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: white;
+}
+
+.badge-internal { background: var(--teal); }
+.badge-surgery { background: var(--accent-orange); }
+.badge-info { background: var(--accent-green); }
+.badge-case { background: var(--navy); }
+
+.post-body {
+  padding: 20px;
+}
+
+.post-body h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--dark-text);
+  margin-bottom: 8px;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.post-body p {
+  font-size: 13.5px;
+  color: var(--light-text);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.post-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: var(--light-text);
+}
+
+/* ============ INFO SECTION ============ */
+.info-section {
+  padding: 60px 0;
+  background: var(--light-bg);
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.info-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.info-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.info-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.info-card ul {
+  list-style: none;
+}
+
+.info-card li {
+  padding: 6px 0;
+  font-size: 14px;
+  color: var(--med-text);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-card li:last-child { border-bottom: none; }
+
+.info-card li::before {
+  content: '›';
+  color: var(--teal);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+/* ============ CONTACT BAR ============ */
+.contact-bar {
+  background: var(--navy);
+  color: white;
+  padding: 40px 0;
+}
+
+.contact-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.contact-info {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-item .icon {
+  width: 36px;
+  height: 36px;
+  background: rgba(42,127,142,0.3);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.contact-item .detail label {
+  font-size: 11px;
+  color: rgba(255,255,255,0.5);
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.contact-item .detail span {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ============ FOOTER ============ */
+.site-footer {
+  background: var(--navy-dark);
+  color: rgba(255,255,255,0.6);
+  padding: 32px 0;
+  font-size: 13px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: rgba(255,255,255,0.5);
+  font-size: 13px;
+}
+
+.footer-links a:hover { color: var(--teal-light); }
+
+/* ============ ARTICLE PAGE ============ */
+.article-page {
+  padding: 48px 0;
+}
+
+.article-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.article-header {
+  margin-bottom: 32px;
+}
+
+.article-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+
+.article-meta {
+  display: flex;
+  gap: 16px;
+  color: var(--light-text);
+  font-size: 14px;
+}
+
+.article-content {
+  font-size: 16px;
+  line-height: 1.85;
+  color: var(--dark-text);
+}
+
+.article-content h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 40px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--teal-bg);
+}
+
+.article-content h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--navy);
+  margin: 32px 0 12px;
+}
+
+.article-content p { margin-bottom: 16px; }
+
+.article-content ul, .article-content ol {
+  margin: 16px 0;
+  padding-left: 24px;
+}
+
+.article-content li { margin-bottom: 8px; }
+
+.article-content blockquote {
+  border-left: 4px solid var(--teal);
+  background: var(--teal-bg);
+  padding: 16px 24px;
+  margin: 24px 0;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-style: italic;
+  color: var(--navy);
+}
+
+.case-flow {
+  display: flex;
+  gap: 8px;
+  margin: 24px 0;
+  flex-wrap: wrap;
+}
+
+.case-step {
+  flex: 1;
+  min-width: 120px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  text-align: center;
+  position: relative;
+}
+
+.case-step::after {
+  content: '→';
+  position: absolute;
+  right: -16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--teal);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.case-step:last-child::after { display: none; }
+
+.case-step .step-label {
+  font-size: 11px;
+  color: var(--teal);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.case-step .step-content {
+  font-size: 13px;
+  color: var(--dark-text);
+  margin-top: 4px;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 1024px) {
+  .specialty-grid { grid-template-columns: repeat(3, 1fr); }
+  .posts-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .nav-toggle { display: block; }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 16px;
+    box-shadow: var(--shadow-md);
+  }
+
+  .main-nav.open { display: block; }
+  .main-nav ul { flex-direction: column; }
+
+  .hero h2 { font-size: 28px; }
+  .hero p.subtitle { font-size: 16px; }
+
+  .specialty-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-grid { grid-template-columns: 1fr; }
+  .posts-grid { grid-template-columns: 1fr; }
+  .info-grid { grid-template-columns: 1fr; }
+  .contact-inner { flex-direction: column; text-align: center; }
+  .contact-info { justify-content: center; }
+}
+
+@media (max-width: 480px) {
+  .specialty-grid { grid-template-columns: 1fr; }
+  .hero { padding: 48px 0 40px; }
+  .hero h2 { font-size: 24px; }
+  .header-inner { padding: 12px 16px; }
+}
+
+</style>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  
+
+  <style>
+    /* Hospital page specific styles */
+    .hospital-hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 50%, #1a4a6e 100%);
+      color: white;
+      padding: 60px 0 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hospital-hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(42,127,142,0.15) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hospital-hero-content {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+
+    .hospital-hero h1 {
+      font-size: 36px;
+      font-weight: 800;
+      line-height: 1.3;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+
+    .hospital-hero p {
+      font-size: 18px;
+      color: rgba(255,255,255,0.75);
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* Main hospital content */
+    .hospital-content {
+      padding: 60px 0;
+    }
+
+    .section-divider {
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--teal), var(--navy));
+      margin: 0 0 20px;
+      border-radius: 2px;
+    }
+
+    .subsection-header {
+      margin-bottom: 32px;
+    }
+
+    .subsection-header h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .subsection-header p {
+      font-size: 16px;
+      color: var(--med-text);
+      line-height: 1.6;
+    }
+
+    /* Medical team grid */
+    .team-detail-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    .team-detail-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .team-detail-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--teal), var(--navy));
+      opacity: 1;
+    }
+
+    .team-detail-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+    }
+
+    .team-detail-icon {
+      width: 52px;
+      height: 52px;
+      background: var(--teal-bg);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+
+    .team-detail-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .team-detail-title {
+      font-size: 13px;
+      color: var(--teal);
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      letter-spacing: 0.5px;
+    }
+
+    .team-detail-card p {
+      font-size: 14.5px;
+      color: var(--med-text);
+      line-height: 1.65;
+      margin-bottom: 12px;
+    }
+
+    .team-detail-card ul {
+      list-style: none;
+      margin: 12px 0 0;
+    }
+
+    .team-detail-card li {
+      font-size: 13.5px;
+      color: var(--med-text);
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .team-detail-card li:last-child {
+      border-bottom: none;
+    }
+
+    .team-detail-card li::before {
+      content: '◦ ';
+      color: var(--teal);
+      font-weight: 700;
+      margin-right: 6px;
+    }
+
+    /* Equipment section */
+    .equipment-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    .equipment-card {
+      background: linear-gradient(135deg, var(--teal-bg) 0%, var(--white) 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      transition: var(--transition);
+    }
+
+    .equipment-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+    }
+
+    .equipment-icon {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .equipment-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .equipment-card p {
+      font-size: 13.5px;
+      color: var(--med-text);
+      line-height: 1.6;
+    }
+
+    /* Schedule section */
+    .schedule-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .schedule-table thead {
+      background: linear-gradient(90deg, var(--teal), var(--teal-light));
+      color: white;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+      padding: 16px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+
+    .schedule-table th {
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .schedule-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .schedule-table tbody tr:hover {
+      background: var(--teal-bg);
+    }
+
+    .schedule-note {
+      background: var(--teal-bg);
+      border-left: 4px solid var(--teal);
+      padding: 16px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 24px;
+      font-size: 13.5px;
+      color: var(--dark-text);
+      line-height: 1.6;
+    }
+
+    /* Parking guide */
+    .parking-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .parking-card {
+      background: var(--white);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      transition: var(--transition);
+    }
+
+    .parking-card:hover {
+      border-color: var(--teal);
+      box-shadow: var(--shadow-md);
+    }
+
+    .parking-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .parking-card ul {
+      list-style: none;
+    }
+
+    .parking-card li {
+      font-size: 14px;
+      color: var(--med-text);
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .parking-card li:last-child {
+      border-bottom: none;
+    }
+
+    .parking-card li::before {
+      content: '✓ ';
+      color: var(--teal);
+      font-weight: 700;
+      margin-right: 8px;
+    }
+
+    /* Trust pillars */
+    .trust-section {
+      background: var(--light-bg);
+      padding: 48px 24px;
+      border-radius: var(--radius);
+      margin-bottom: 40px;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+
+    .trust-pillar {
+      background: var(--white);
+      padding: 24px 20px;
+      border-radius: var(--radius-sm);
+      text-align: center;
+      transition: var(--transition);
+      border: 1px solid var(--border);
+    }
+
+    .trust-pillar:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+      border-color: var(--teal);
+    }
+
+    .trust-icon {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .trust-pillar p {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.5;
+    }
+
+    /* Specialty pills */
+    .specialty-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .specialty-pill {
+      display: inline-block;
+      background: var(--teal-bg);
+      color: var(--teal);
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--teal);
+    }
+
+    /* Introduction cards */
+    .intro-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    .intro-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      transition: var(--transition);
+    }
+
+    .intro-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--teal);
+    }
+
+    .intro-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .intro-card p {
+      font-size: 14px;
+      color: var(--med-text);
+      line-height: 1.7;
+      margin-bottom: 12px;
+    }
+
+    .intro-card strong {
+      color: var(--teal);
+      font-weight: 600;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .team-detail-grid { grid-template-columns: 1fr; }
+      .equipment-grid { grid-template-columns: repeat(2, 1fr); }
+      .parking-grid { grid-template-columns: 1fr; }
+      .trust-grid { grid-template-columns: repeat(3, 1fr); }
+      .intro-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .hospital-hero h1 { font-size: 26px; }
+      .subsection-header h2 { font-size: 22px; }
+      .team-detail-grid { grid-template-columns: 1fr; }
+      .equipment-grid { grid-template-columns: 1fr; }
+      .trust-grid { grid-template-columns: repeat(2, 1fr); }
+      .schedule-table th, .schedule-table td { padding: 12px 8px; font-size: 12px; }
+    }
+
+    @media (max-width: 480px) {
+      .hospital-hero h1 { font-size: 20px; }
+      .hospital-hero p { font-size: 14px; }
+      .subsection-header h2 { font-size: 20px; }
+      .equipment-grid { grid-template-columns: 1fr; }
+      .trust-grid { grid-template-columns: 1fr; }
+      .specialty-pills { gap: 8px; }
+      .specialty-pill { font-size: 12px; padding: 6px 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="logo" aria-label="원헬스동물의료센터 홈">
+        <div class="logo-icon" aria-hidden="true">OH</div>
+        <div class="logo-text">
+          <h1>원헬스동물의료센터</h1>
+          <span>OneHealth Animal Medical Center</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-label="메뉴 열기" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰</button>
+      <nav class="main-nav" role="navigation" aria-label="메인 네비게이션">
+        <ul>
+          <li><a href="../index.html">홈</a></li>
+          <li><a href="hospital.html" class="active">병원 안내</a></li>
+          <li><a href="pet-health.html">반려동물정보</a></li>
+          <li><a href="basic-info.html">기본정보</a></li>
+          <li><a href="cases.html">진료케이스</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hospital-hero" role="banner">
+    <div class="container">
+      <div class="hospital-hero-content">
+        <h1>병원 안내</h1>
+        <p>2009년부터 울산 지역 반려동물의 건강을 지키고 있는 원헬스동물의료센터의 의료진, 장비, 진료 정보를 소개합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main class="hospital-content" role="main">
+    <div class="container">
+
+      <!-- ========== 1. 의료진 안내 ========== -->
+      <article>
+        <div class="subsection-header">
+          <span class="section-divider"></span>
+          <h2>1. 의료진 안내</h2>
+          <p>석·박사급 수의사와 전문 테크니션으로 구성된 원헬스동물의료센터의 전문 의료진을 소개합니다.</p>
+        </div>
+
+        <div style="margin-bottom: 32px;">
+          <p style="font-size: 15px; color: var(--med-text); line-height: 1.7; margin-bottom: 16px;">
+            원헬스동물의료센터는 <strong>내과 박사과정 원장을 중심으로</strong> 내과, 외과, 영상의학 분야의 석사급 수의사들이 협력하여 진료합니다.
+            각 분야의 전문가가 담당하는 체계적인 의료 시스템으로, 반려동물의 질병을 정확히 진단하고 효과적으로 치료합니다.
+          </p>
+        </div>
+
+        <div class="team-detail-grid">
+          <!-- 원장 -->
+          <div class="team-detail-card">
+            <div class="team-detail-icon">👨‍⚕️</div>
+            <h3>원장</h3>
+            <p class="team-detail-title">내과 박사과정 · 진료 총괄</p>
+            <p>
+              내과 박사과정 수의사로서 대학병원 수준의 최신 진료 기술과 이론으로 무장한 진료 리더입니다.
+              소화기, 호흡기, 내분비 질환부터 심장 질환, 신장 질환 등 복합적인 내과 질환을 종합적으로 접근합니다.
+            </p>
+            <ul>
+              <li>내과 박사과정 이수 중</li>
+              <li>대학병원 진료 경험 풍부</li>
+              <li>학술 논문 다수 발표</li>
+              <li>진료 기술 지속적 업그레이드</li>
+            </ul>
+          </div>
+
+          <!-- 내과 전문 수의사 -->
+          <div class="team-detail-card">
+            <div class="team-detail-icon">🩺</div>
+            <h3>내과 전문 수의사 (2명)</h3>
+            <p class="team-detail-title">내과 석사 · 전문 진료</p>
+            <p>
+              내과 석사 학위를 취득한 전문가로, 소화기계 질환, 호흡기 질환, 내분비질환(당뇨병, 갑상선질환) 등의 내과적 질환 진료를 담당합니다.
+              체계적인 진단과 장기적 치료 계획으로 만성질환 관리에 특화되어 있습니다.
+            </p>
+            <ul>
+              <li>내과 석사 학위 취득</li>
+              <li>만성질환 관리 특화</li>
+              <li>영양 관리 상담 제공</li>
+              <li>보호자 교육 프로그램 운영</li>
+            </ul>
+          </div>
+
+          <!-- 외과 전문 수의사 -->
+          <div class="team-detail-card">
+            <div class="team-detail-icon">🔬</div>
+            <h3>외과 전문 수의사</h3>
+            <p class="team-detail-title">외과 석사 · 수술 담당</p>
+            <p>
+              외과 석사 학위를 가진 전문 외과의로, 정형외과와 일반외과 수술의 모든 영역을 담당합니다.
+              골절 고정, 십자인대 수술, 슬개골 탈구 교정부터 종양 제거, 이물 제거까지 정밀한 수술 기술을 제공합니다.
+            </p>
+            <ul>
+              <li>외과 석사 학위 취득</li>
+              <li>정형외과 전문 기술</li>
+              <li>일반외과 종합 수술</li>
+              <li>최신 수술 기법 적용</li>
+            </ul>
+          </div>
+
+          <!-- 영상의학 전문 수의사 -->
+          <div class="team-detail-card">
+            <div class="team-detail-icon">📡</div>
+            <h3>영상의학 전문 수의사</h3>
+            <p class="team-detail-title">영상의학 석사 · 진단 담당</p>
+            <p>
+              영상의학 석사 학위를 소유한 전문가로, 초음파 검사, X-ray 판독, CT 촬영 및 판독을 담당합니다.
+              정밀한 영상 진단으로 질병을 조기에 발견하고 정확한 진료 방향을 제시합니다.
+            </p>
+            <ul>
+              <li>영상의학 석사 학위 취득</li>
+              <li>초음파 검사 전문가</li>
+              <li>CT 촬영 및 판독</li>
+              <li>심장 초음파 검사 담당</li>
+            </ul>
+          </div>
+
+          <!-- 일반 수의사 -->
+          <div class="team-detail-card">
+            <div class="team-detail-icon">💊</div>
+            <h3>일반 수의사</h3>
+            <p class="team-detail-title">수의사 · 예방의학</p>
+            <p>
+              일반 진료와 예방의학을 담당하는 수의사로, 정기 검진, 예방접종, 기본 건강 상담 등 반려동물의 기초 건강 관리를 제공합니다.
+              친절하고 상세한 보호자 상담으로 믿음직한 진료 경험을 선사합니다.
+            </p>
+            <ul>
+              <li>일반 진료 수행</li>
+              <li>예방접종 관리</li>
+              <li>정기 건강 검진</li>
+              <li>보호자 상담 전담</li>
+            </ul>
+          </div>
+
+          <!-- 전문 테크니션 -->
+          <div class="team-detail-card">
+            <div class="team-detail-icon">👥</div>
+            <h3>전문 테크니션 (12명)</h3>
+            <p class="team-detail-title">동물 간호사 · 24시간 관리</p>
+            <p>
+              12명의 전문 테크니션이 24시간 교대로 입원 환자를 모니터링하고 간호합니다.
+              약물 투여, 검사 보조, 환자 모니터링, 위생 관리 등 고도의 전문적 간호 업무를 수행합니다.
+            </p>
+            <ul>
+              <li>24시간 입원 관리</li>
+              <li>응급 상황 대응</li>
+              <li>재활 치료 보조</li>
+              <li>감염 관리 전문</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="trust-section">
+          <div style="margin-bottom: 24px;">
+            <h3 style="font-size: 20px; font-weight: 700; color: var(--navy); text-align: center; margin-bottom: 8px;">원헬스가 선택받는 5가지 신뢰 기둥</h3>
+          </div>
+          <div class="trust-grid">
+            <div class="trust-pillar">
+              <div class="trust-icon">🎓</div>
+              <p>석·박사급<br>전문 의료진</p>
+            </div>
+            <div class="trust-pillar">
+              <div class="trust-icon">📚</div>
+              <p>지속적인<br>학술 활동</p>
+            </div>
+            <div class="trust-pillar">
+              <div class="trust-icon">🔬</div>
+              <p>최신식<br>의료 장비</p>
+            </div>
+            <div class="trust-pillar">
+              <div class="trust-icon">💬</div>
+              <p>보호자와<br>충분한 소통</p>
+            </div>
+            <div class="trust-pillar">
+              <div class="trust-icon">⚙️</div>
+              <p>체계적<br>진료 시스템</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ========== 2. 의료장비 안내 ========== -->
+      <article>
+        <div class="subsection-header">
+          <span class="section-divider"></span>
+          <h2>2. 의료장비 안내</h2>
+          <p>최신 진단 및 치료 장비로 정확하고 효과적인 의료 서비스를 제공합니다.</p>
+        </div>
+
+        <div style="margin-bottom: 24px;">
+          <p style="font-size: 15px; color: var(--med-text); line-height: 1.7;">
+            원헬스동물의료센터는 <strong>대학병원 수준의 최신 의료장비</strong>를 갖춘 시설을 자랑합니다.
+            각 분야의 전문가가 최신 기술을 활용하여 정밀한 진단과 효과적인 치료를 가능하게 합니다.
+          </p>
+        </div>
+
+        <div class="equipment-grid">
+          <!-- 디지털 X-ray -->
+          <div class="equipment-card">
+            <div class="equipment-icon">📊</div>
+            <h3>디지털 X-ray</h3>
+            <p>
+              고해상도 디지털 X-ray 시스템으로 뼈, 폐, 복부 등의 영상 진단을 수행합니다.
+              신속한 촬영과 즉시 이미지 확인으로 빠른 진단이 가능합니다.
+            </p>
+          </div>
+
+          <!-- 초음파 진단기 -->
+          <div class="equipment-card">
+            <div class="equipment-icon">🫀</div>
+            <h3>고주파 초음파 진단기</h3>
+            <p>
+              심장, 복부 장기, 갑상선 등의 초음파 검사를 수행합니다.
+              특히 심장 초음파로 심장병 조기 진단에 탁월합니다.
+            </p>
+          </div>
+
+          <!-- CT 스캔 -->
+          <div class="equipment-card">
+            <div class="equipment-icon">🧬</div>
+            <h3>CT 스캔 시스템</h3>
+            <p>
+              3차원 단층촬영으로 복잡한 질병을 정밀하게 진단합니다.
+              종양, 척추질환, 폐질환 등의 정확한 판단에 필수적입니다.
+            </p>
+          </div>
+
+          <!-- 생화학 자동분석기 -->
+          <div class="equipment-card">
+            <div class="equipment-icon">🧪</div>
+            <h3>생화학 자동분석기</h3>
+            <p>
+              혈액 검사에서 간, 신장, 단백질 등 50개 이상의 항목을 빠르게 분석합니다.
+              정확한 수치로 질병 진단의 기초를 제공합니다.
+            </p>
+          </div>
+
+          <!-- 혈액 응고 검사기 -->
+          <div class="equipment-card">
+            <div class="equipment-icon">🩸</div>
+            <h3>혈액응고 검사기</h3>
+            <p>
+              PT, PTT 등 혈액 응고 기능을 검사합니다.
+              수술 전 안전성 평가와 응고장애 진단에 필수입니다.
+            </p>
+          </div>
+
+          <!-- 심전도 기계 -->
+          <div class="equipment-card">
+            <div class="equipment-icon">📈</div>
+            <h3>심전도 기계</h3>
+            <p>
+              심장의 전기적 활동을 기록하여 부정맥, 심근경색 등을 진단합니다.
+              심장 질환 평가의 기본 장비입니다.
+            </p>
+          </div>
+
+          <!-- 혈압 측정기 -->
+          <div class="equipment-card">
+            <div class="equipment-icon">💓</div>
+            <h3>비침습적 혈압 측정기</h3>
+            <p>
+              동물에게 스트레스를 주지 않고 정확한 혈압을 측정합니다.
+              고혈압 진단과 모니터링에 활용됩니다.
+            </p>
+          </div>
+
+          <!-- 수술 현미경 -->
+          <div class="equipment-card">
+            <div class="equipment-icon">🔬</div>
+            <h3>수술 현미경</h3>
+            <p>
+              확대된 시야로 정밀한 수술을 가능하게 합니다.
+              정형외과, 안과 수술에 필수적인 장비입니다.
+            </p>
+          </div>
+
+          <!-- 마취 모니터링 시스템 -->
+          <div class="equipment-card">
+            <div class="equipment-icon">⚕️</div>
+            <h3>마취 모니터링 시스템</h3>
+            <p>
+              수술 중 심박수, 혈압, 산소포화도, 이산화탄소 등을 지속적으로 감시합니다.
+              안전한 마취 관리를 위한 핵심 장비입니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="intro-card" style="margin-top: 32px;">
+          <h3>신약 및 치료법 도입</h3>
+          <p>
+            원헬스동물의료센터는 <strong>국내외 최신 신약과 치료법</strong>을 지속적으로 도입하고 있습니다.
+            학술 활동을 통해 최신 의료 정보를 습득하고, 임상에 적용하여 반려동물의 더 나은 치료 예후를 제공합니다.
+          </p>
+          <p style="margin-top: 12px; font-size: 13.5px;">
+            <strong>예시:</strong> 고급 항암제, 생물학적 치료제, 최신 수술 기법(최소침습 수술),
+            재활 치료 프로그램, 정밀 영상진단 기법 등을 적극 도입하여 최고 수준의 진료를 실현합니다.
+          </p>
+        </div>
+      </article>
+
+      <!-- ========== 3. 진료스케줄 ========== -->
+      <article>
+        <div class="subsection-header">
+          <span class="section-divider"></span>
+          <h2>3. 진료스케줄</h2>
+          <p>원헬스동물의료센터의 진료 시간과 24시간 입원관리 시스템을 안내합니다.</p>
+        </div>
+
+        <div class="schedule-note">
+          <strong>⏰ 24시간 입원관리 운영</strong><br>
+          원헬스동물의료센터는 24시간 입원 환자 모니터링 시스템을 운영하고 있습니다.
+          전문 테크니션 12명이 교대로 입원 환자의 생체신호를 지속적으로 감시하며, 응급 상황 발생 시 즉시 담당 의료진에게 보고됩니다.
+        </div>
+
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>요일</th>
+              <th>진료 시간</th>
+              <th>점심시간</th>
+              <th>진료 내용</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="font-weight: 600;">월 ~ 금<br>(평일)</td>
+              <td>09:00 ~ 19:00</td>
+              <td>13:00 ~ 14:00</td>
+              <td>전체 진료<br>(내과, 외과, 검진)</td>
+            </tr>
+            <tr>
+              <td style="font-weight: 600;">토요일</td>
+              <td>09:00 ~ 17:00</td>
+              <td>13:00 ~ 14:00</td>
+              <td>전체 진료<br>(예약 권장)</td>
+            </tr>
+            <tr>
+              <td style="font-weight: 600;">일요일</td>
+              <td>11:00 ~ 16:00</td>
+              <td>없음</td>
+              <td>응급/예약진료<br>입원 환자 케어</td>
+            </tr>
+            <tr>
+              <td style="font-weight: 600;">공휴일</td>
+              <td colspan="3">응급 진료 및 입원 환자 관리 운영<br>사전 전화 상담 권장 (052-247-7975)</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="intro-grid">
+          <div class="intro-card">
+            <h3>진료 예약 안내</h3>
+            <p>
+              <strong>전화 예약:</strong> 052-247-7975<br>
+              <strong>예약 가능 시간:</strong> 진료 시간 내 언제든지
+            </p>
+            <p style="margin-top: 12px; font-size: 13.5px; color: var(--dark-text);">
+              특히 정형외과 수술, 심장 초음파 검사, 종양 관련 상담 등은 사전 예약으로 충분한 진료 시간을 확보하실 것을 권장합니다.
+            </p>
+          </div>
+
+          <div class="intro-card">
+            <h3>응급진료 안내</h3>
+            <p>
+              <strong>응급 상황 시:</strong> 우선 전화 문의<br>
+              (052-247-7975)
+            </p>
+            <p style="margin-top: 12px; font-size: 13.5px; color: var(--dark-text);">
+              야간, 새벽, 공휴일에 응급 상황이 발생하면 전화로 상황을 설명하신 후 병원으로 방문하시기 바랍니다.
+            </p>
+          </div>
+        </div>
+
+        <div style="background: var(--light-bg); padding: 28px; border-radius: var(--radius); margin-top: 24px;">
+          <h3 style="font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 16px;">
+            💡 진료 전 준비물
+          </h3>
+          <ul style="list-style: none; font-size: 14px; color: var(--med-text); line-height: 1.7;">
+            <li style="margin-bottom: 10px;">
+              <strong style="color: var(--teal);">예방접종 기록:</strong> 있을 경우 준비해 오세요. (진료에 도움이 됩니다)
+            </li>
+            <li style="margin-bottom: 10px;">
+              <strong style="color: var(--teal);">과거 진료 기록:</strong> 다른 병원 검사 결과가 있으면 좋습니다.
+            </li>
+            <li style="margin-bottom: 10px;">
+              <strong style="color: var(--teal);">증상 기록:</strong> 언제부터 어떤 증상이 있었는지 메모해 오세요.
+            </li>
+            <li>
+              <strong style="color: var(--teal);">신분증(보호자):</strong> 초진 시 신분증 확인이 필요합니다.
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ========== 4. 주차 안내 ========== -->
+      <article>
+        <div class="subsection-header">
+          <span class="section-divider"></span>
+          <h2>4. 주차 안내</h2>
+          <p>원헬스동물의료센터는 넓은 주차 공간으로 편안한 방문을 보장합니다.</p>
+        </div>
+
+        <div class="parking-grid">
+          <div class="parking-card">
+            <div class="parking-title">🏢 건물 내 주차타워</div>
+            <ul>
+              <li>경민빌딩 1층 병원 바로 인접</li>
+              <li>자동 주차 시스템으로 편리한 이용</li>
+              <li>악천후 시에도 안전한 주차</li>
+              <li>24시간 접근 가능</li>
+            </ul>
+          </div>
+
+          <div class="parking-card">
+            <div class="parking-title">🚗 건물 뒷편 전용주차장</div>
+            <ul>
+              <li>넓은 옥외 주차장</li>
+              <li>보호자 동반 시 시간이 오래 걸릴 경우 안정적</li>
+              <li>병원 입구에서 가까운 위치</li>
+              <li>차량 통행이 많지 않아 안전함</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="background: var(--teal-bg); padding: 28px; border-radius: var(--radius); margin-top: 32px; border-left: 4px solid var(--teal);">
+          <h3 style="font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 16px;">
+            📍 오시는 길
+          </h3>
+          <p style="font-size: 15px; color: var(--dark-text); margin-bottom: 12px; font-weight: 600;">
+            울산광역시 남구 북부순환도로 23 경민빌딩 1층 (무거동 228-1번지)
+          </p>
+          <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 16px;">
+            <div>
+              <p style="font-size: 13px; color: var(--med-text); margin-bottom: 6px;">
+                <strong>버스:</strong> 무거 5-1, 5-2, 11, 300번<br>
+                "경민빌딩" 정류장 하차
+              </p>
+            </div>
+            <div>
+              <p style="font-size: 13px; color: var(--med-text); margin-bottom: 6px;">
+                <strong>차량:</strong> 내비게이션 검색<br>
+                "경민빌딩" 또는 주소로 검색
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 32px; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px;">
+          <h3 style="font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 16px;">
+            ℹ️ 주차 시 안내사항
+          </h3>
+          <ul style="list-style: none; font-size: 14px; color: var(--med-text); line-height: 1.8;">
+            <li style="margin-bottom: 10px;">
+              <span style="color: var(--teal); font-weight: 700;">•</span>
+              주차타워 사용 시 건물 1층 입구에서 표를 받고 진료를 보신 후 환산하시면 됩니다.
+            </li>
+            <li style="margin-bottom: 10px;">
+              <span style="color: var(--teal); font-weight: 700;">•</span>
+              장시간 주차가 필요한 경우 뒷편 전용주차장 이용을 권장합니다.
+            </li>
+            <li style="margin-bottom: 10px;">
+              <span style="color: var(--teal); font-weight: 700;">•</span>
+              장애인 또는 고령 보호자께서는 건물 입구 바로 앞 주차 공간 이용 가능합니다. (직원에게 말씀해 주세요)
+            </li>
+            <li style="margin-bottom: 10px;">
+              <span style="color: var(--teal); font-weight: 700;">•</span>
+              진료 중 반려동물을 혼자 두어서는 안 됩니다. 항상 함께 입실해 주세요.
+            </li>
+            <li>
+              <span style="color: var(--teal); font-weight: 700;">•</span>
+              주차 문제로 어려움이 있으시면 전화 문의 부탁드립니다. (052-247-7975)
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ========== 5. 병원 시설 & 특징 ========== -->
+      <article style="margin-top: 60px;">
+        <div class="subsection-header">
+          <span class="section-divider"></span>
+          <h2>5. 병원 시설 및 특징</h2>
+          <p>반려동물과 보호자를 배려한 원헬스동물의료센터의 시설을 소개합니다.</p>
+        </div>
+
+        <div class="intro-grid">
+          <div class="intro-card">
+            <h3>고양이 친화병원 환경</h3>
+            <p>
+              고양이는 개보다 스트레스에 민감합니다. 원헬스동물의료센터는
+              <strong>고양이 전용 대기공간</strong>을 마련하여 개와의 접촉을 최소화합니다.
+            </p>
+            <p style="margin-top: 12px; font-size: 13.5px;">
+              • 분리된 동선<br>
+              • 조용한 환경<br>
+              • 스트레스 최소화 프로토콜
+            </p>
+          </div>
+
+          <div class="intro-card">
+            <h3>24시간 입원관리 시스템</h3>
+            <p>
+              입원한 반려동물은 전문 테크니션 12명이 교대로 24시간 모니터링합니다.
+              <strong>심박수, 혈압, 산소포화도 등</strong>을 지속적으로 감시합니다.
+            </p>
+            <p style="margin-top: 12px; font-size: 13.5px;">
+              • 실시간 모니터링<br>
+              • 응급 대응 체계<br>
+              • 의료진과의 신속한 보고
+            </p>
+          </div>
+
+          <div class="intro-card">
+            <h3>보호자 소통 문화</h3>
+            <p>
+              진료 과정에서 <strong>보호자와의 충분한 상담</strong>을 중시합니다.
+              질병의 원인, 치료 방법, 예후까지 자세히 설명해 드립니다.
+            </p>
+            <p style="margin-top: 12px; font-size: 13.5px;">
+              • 상세한 설명<br>
+              • 진료 후 교육<br>
+              • 정기 상담 가능
+            </p>
+          </div>
+
+          <div class="intro-card">
+            <h3>학술 활동 지원</h3>
+            <p>
+              의료진이 적극적으로 <strong>학술 발표 및 논문 작성</strong>을 하고 있습니다.
+              최신 의료 정보를 임상에 반영합니다.
+            </p>
+            <p style="margin-top: 12px; font-size: 13.5px;">
+              • 학술지 논문 발표<br>
+              • 세미나 참석<br>
+              • 교육 프로그램 운영
+            </p>
+          </div>
+        </div>
+
+        <div class="specialty-pills" style="margin-top: 40px;">
+          <span class="specialty-pill">24시간 입원관리</span>
+          <span class="specialty-pill">고양이 친화병원</span>
+          <span class="specialty-pill">심장 특화 진료</span>
+          <span class="specialty-pill">정형외과 수술</span>
+          <span class="specialty-pill">노령질환 전문</span>
+          <span class="specialty-pill">난치질환 진료</span>
+          <span class="specialty-pill">영상진단 전문</span>
+          <span class="specialty-pill">응급진료</span>
+        </div>
+      </article>
+
+      <!-- ========== 병원 소개 박스 ========== -->
+      <section style="background: linear-gradient(135deg, var(--teal-bg) 0%, rgba(42,127,142,0.05) 100%); border-radius: var(--radius); padding: 40px; margin-top: 60px; border: 1px solid var(--border);">
+        <div style="text-align: center; max-width: 700px; margin: 0 auto;">
+          <h2 style="font-size: 26px; font-weight: 700; color: var(--navy); margin-bottom: 16px;">
+            원헬스동물의료센터
+          </h2>
+          <p style="font-size: 15px; color: var(--med-text); line-height: 1.8; margin-bottom: 20px;">
+            2009년 개원 이래, 16년간 울산 지역 반려동물의 건강을 지키고 있습니다.
+            2020년 확장 개원으로 더욱 진화된 의료 시스템과 최신 장비를 갖추었습니다.
+          </p>
+          <p style="font-size: 18px; font-weight: 700; color: var(--teal); margin-bottom: 24px;">
+            "사람과 동물과 사회를 건강하게"
+          </p>
+          <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+            <a href="tel:052-247-7975" style="display: inline-block; padding: 12px 28px; background: var(--teal); color: white; border-radius: var(--radius-sm); font-weight: 600; transition: var(--transition);">
+              전화 예약: 052-247-7975
+            </a>
+            <a href="https://blog.naver.com/ohamc" target="_blank" rel="noopener" style="display: inline-block; padding: 12px 28px; background: var(--white); color: var(--teal); border: 2px solid var(--teal); border-radius: var(--radius-sm); font-weight: 600; transition: var(--transition);">
+              네이버 블로그 →
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ========== CONTACT BAR ========== -->
+  <section class="contact-bar" aria-label="연락처">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="icon">📞</div>
+            <div class="detail">
+              <label>전화 예약</label>
+              <span>052-247-7975</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">📍</div>
+            <div class="detail">
+              <label>주소</label>
+              <span>울산 남구 북부순환도로 23</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">🅿️</div>
+            <div class="detail">
+              <label>주차</label>
+              <span>주차타워 + 전용주차장</span>
+            </div>
+          </div>
+        </div>
+        <a href="tel:052-247-7975" class="btn-primary" style="background:var(--teal);color:white;padding:12px 28px;border-radius:8px;font-weight:600;">지금 전화하기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="color:rgba(255,255,255,0.8);">원헬스동물의료센터</strong> ·
+          울산광역시 남구 북부순환도로 23 경민빌딩 1층 · TEL. 052-247-7975
+        </div>
+        <div class="footer-links">
+          <a href="https://blog.naver.com/ohamc" target="_blank" rel="noopener">네이버 블로그</a>
+          <a href="hospital.html">병원 안내</a>
+          <a href="cases.html">진료케이스</a>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:16px;font-size:12px;color:rgba(255,255,255,0.35);">
+        &copy; 2026 원헬스동물의료센터. All rights reserved. 사람과 동물과 사회를 건강하게.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,1998 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>진료케이스 안내 - 원헬스동물의료센터</title>
+    <meta name="description" content="원헬스동물의료센터의 진료 케이스 소개. 내과, 외과, 치과 질환의 진단부터 치료까지 상세한 임상 사례를 확인하세요.">
+    <meta name="keywords" content="동물병원, 진료케이스, 심장질환, 정형외과, 동물치과, 울산동물병원">
+    <meta property="og:title" content="진료케이스 안내 - 원헬스동물의료센터">
+    <meta property="og:description" content="원헬스동물의료센터의 진료 케이스 소개. 내과, 외과, 치과 질환의 진단부터 치료까지.">
+    <meta property="og:type" content="website">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalWebPage",
+      "name": "진료케이스 안내",
+      "description": "원헬스동물의료센터의 진료 케이스 소개",
+      "url": "https://example.com/pages/cases.html",
+      "provider": {
+        "@type": "MedicalBusiness",
+        "name": "원헬스동물의료센터",
+        "telephone": "052-247-7975",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "울산광역시 남구 북부순환도로 23 경민빌딩 1층"
+        }
+      }
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+/* ============================================
+   OneHealth Animal Medical Center Blog
+   Professional Veterinary Blog Stylesheet
+   ============================================ */
+
+:root {
+  --navy: #1B3A5C;
+  --navy-dark: #132B45;
+  --teal: #2A7F8E;
+  --teal-light: #3A9FB0;
+  --teal-bg: #E8F4F6;
+  --warm-white: #FAFBFC;
+  --light-bg: #F0F5F8;
+  --dark-text: #2D3436;
+  --med-text: #555B60;
+  --light-text: #8E9499;
+  --border: #E1E5E8;
+  --white: #FFFFFF;
+  --accent-orange: #E67E22;
+  --accent-green: #27AE60;
+  --shadow-sm: 0 1px 3px rgba(27,58,92,0.08);
+  --shadow-md: 0 4px 12px rgba(27,58,92,0.1);
+  --shadow-lg: 0 8px 30px rgba(27,58,92,0.12);
+  --radius: 12px;
+  --radius-sm: 8px;
+  --max-width: 1200px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Reset & Base */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--dark-text);
+  background: var(--warm-white);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--teal); text-decoration: none; transition: var(--transition); }
+a:hover { color: var(--navy); }
+
+img { max-width: 100%; height: auto; display: block; }
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ============ HEADER ============ */
+.site-header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.95);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(135deg, var(--teal), var(--navy));
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.logo-text h1 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+.logo-text span {
+  font-size: 12px;
+  color: var(--light-text);
+  letter-spacing: 0.5px;
+}
+
+/* Navigation */
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 4px;
+}
+
+.main-nav a {
+  display: block;
+  padding: 8px 16px;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: var(--med-text);
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.main-nav a:hover, .main-nav a.active {
+  color: var(--teal);
+  background: var(--teal-bg);
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: var(--navy);
+  cursor: pointer;
+  padding: 8px;
+}
+
+/* ============ HERO ============ */
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 50%, #1a4a6e 100%);
+  color: white;
+  padding: 80px 0 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(42,127,142,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  background: rgba(42,127,142,0.3);
+  border: 1px solid rgba(42,127,142,0.5);
+  border-radius: 20px;
+  font-size: 13px;
+  color: #8ED8E4;
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+}
+
+.hero h2 {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 16px;
+  letter-spacing: -0.5px;
+}
+
+.hero h2 em {
+  font-style: normal;
+  color: var(--teal-light);
+}
+
+.hero p.subtitle {
+  font-size: 18px;
+  color: rgba(255,255,255,0.75);
+  max-width: 600px;
+  margin: 0 auto 32px;
+  line-height: 1.6;
+}
+
+.hero-contact {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.hero-contact .btn-primary {
+  background: var(--teal);
+  color: white;
+}
+
+.hero-contact .btn-primary:hover {
+  background: var(--teal-light);
+  transform: translateY(-1px);
+}
+
+.hero-contact .btn-secondary {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: white;
+}
+
+.hero-contact .btn-secondary:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* ============ SPECIALTIES (5 features) ============ */
+.specialties {
+  padding: 60px 0;
+  background: var(--white);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.section-header p {
+  color: var(--med-text);
+  font-size: 16px;
+}
+
+.specialty-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.specialty-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 20px;
+  text-align: center;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.specialty-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--teal), var(--navy));
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.specialty-card:hover {
+  border-color: var(--teal);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.specialty-card:hover::before { opacity: 1; }
+
+.specialty-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 16px;
+  background: var(--teal-bg);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  transition: var(--transition);
+}
+
+.specialty-card:hover .specialty-icon {
+  background: var(--teal);
+  color: white;
+  transform: scale(1.05);
+}
+
+.specialty-card h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.specialty-card p {
+  font-size: 13px;
+  color: var(--med-text);
+  line-height: 1.5;
+}
+
+/* ============ ABOUT SECTION ============ */
+.about-section {
+  padding: 60px 0;
+  background: var(--light-bg);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.about-content h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+.about-content p {
+  color: var(--med-text);
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.stat-item {
+  background: var(--white);
+  padding: 20px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+
+.stat-item .number {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--teal);
+  display: block;
+}
+
+.stat-item .label {
+  font-size: 13px;
+  color: var(--light-text);
+  margin-top: 4px;
+}
+
+.about-team {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: var(--shadow-md);
+}
+
+.team-header {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--teal-bg);
+}
+
+.team-member {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.team-member:last-child { border-bottom: none; }
+
+.member-avatar {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, var(--teal-bg), var(--light-bg));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.member-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.member-info span {
+  font-size: 12.5px;
+  color: var(--light-text);
+}
+
+/* ============ BLOG POSTS ============ */
+.blog-section {
+  padding: 60px 0;
+}
+
+.category-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.category-tab {
+  padding: 8px 20px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--med-text);
+  background: var(--white);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.category-tab:hover, .category-tab.active {
+  background: var(--teal);
+  color: white;
+  border-color: var(--teal);
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.post-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.post-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.post-thumb {
+  height: 180px;
+  background: linear-gradient(135deg, var(--teal-bg), var(--light-bg));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  position: relative;
+}
+
+.post-category-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: white;
+}
+
+.badge-internal { background: var(--teal); }
+.badge-surgery { background: var(--accent-orange); }
+.badge-info { background: var(--accent-green); }
+.badge-case { background: var(--navy); }
+
+.post-body {
+  padding: 20px;
+}
+
+.post-body h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--dark-text);
+  margin-bottom: 8px;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.post-body p {
+  font-size: 13.5px;
+  color: var(--light-text);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.post-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: var(--light-text);
+}
+
+/* ============ INFO SECTION ============ */
+.info-section {
+  padding: 60px 0;
+  background: var(--light-bg);
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.info-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.info-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.info-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.info-card ul {
+  list-style: none;
+}
+
+.info-card li {
+  padding: 6px 0;
+  font-size: 14px;
+  color: var(--med-text);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-card li:last-child { border-bottom: none; }
+
+.info-card li::before {
+  content: '›';
+  color: var(--teal);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+/* ============ CONTACT BAR ============ */
+.contact-bar {
+  background: var(--navy);
+  color: white;
+  padding: 40px 0;
+}
+
+.contact-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.contact-info {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-item .icon {
+  width: 36px;
+  height: 36px;
+  background: rgba(42,127,142,0.3);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.contact-item .detail label {
+  font-size: 11px;
+  color: rgba(255,255,255,0.5);
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.contact-item .detail span {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ============ FOOTER ============ */
+.site-footer {
+  background: var(--navy-dark);
+  color: rgba(255,255,255,0.6);
+  padding: 32px 0;
+  font-size: 13px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: rgba(255,255,255,0.5);
+  font-size: 13px;
+}
+
+.footer-links a:hover { color: var(--teal-light); }
+
+/* ============ ARTICLE PAGE ============ */
+.article-page {
+  padding: 48px 0;
+}
+
+.article-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.article-header {
+  margin-bottom: 32px;
+}
+
+.article-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+
+.article-meta {
+  display: flex;
+  gap: 16px;
+  color: var(--light-text);
+  font-size: 14px;
+}
+
+.article-content {
+  font-size: 16px;
+  line-height: 1.85;
+  color: var(--dark-text);
+}
+
+.article-content h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 40px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--teal-bg);
+}
+
+.article-content h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--navy);
+  margin: 32px 0 12px;
+}
+
+.article-content p { margin-bottom: 16px; }
+
+.article-content ul, .article-content ol {
+  margin: 16px 0;
+  padding-left: 24px;
+}
+
+.article-content li { margin-bottom: 8px; }
+
+.article-content blockquote {
+  border-left: 4px solid var(--teal);
+  background: var(--teal-bg);
+  padding: 16px 24px;
+  margin: 24px 0;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-style: italic;
+  color: var(--navy);
+}
+
+.case-flow {
+  display: flex;
+  gap: 8px;
+  margin: 24px 0;
+  flex-wrap: wrap;
+}
+
+.case-step {
+  flex: 1;
+  min-width: 120px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  text-align: center;
+  position: relative;
+}
+
+.case-step::after {
+  content: '→';
+  position: absolute;
+  right: -16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--teal);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.case-step:last-child::after { display: none; }
+
+.case-step .step-label {
+  font-size: 11px;
+  color: var(--teal);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.case-step .step-content {
+  font-size: 13px;
+  color: var(--dark-text);
+  margin-top: 4px;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 1024px) {
+  .specialty-grid { grid-template-columns: repeat(3, 1fr); }
+  .posts-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .nav-toggle { display: block; }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 16px;
+    box-shadow: var(--shadow-md);
+  }
+
+  .main-nav.open { display: block; }
+  .main-nav ul { flex-direction: column; }
+
+  .hero h2 { font-size: 28px; }
+  .hero p.subtitle { font-size: 16px; }
+
+  .specialty-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-grid { grid-template-columns: 1fr; }
+  .posts-grid { grid-template-columns: 1fr; }
+  .info-grid { grid-template-columns: 1fr; }
+  .contact-inner { flex-direction: column; text-align: center; }
+  .contact-info { justify-content: center; }
+}
+
+@media (max-width: 480px) {
+  .specialty-grid { grid-template-columns: 1fr; }
+  .hero { padding: 48px 0 40px; }
+  .hero h2 { font-size: 24px; }
+  .header-inner { padding: 12px 16px; }
+}
+
+</style>
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .page-header h1 {
+            font-size: 2.5em;
+            margin: 0 0 10px 0;
+            font-weight: 700;
+        }
+
+        .page-header p {
+            font-size: 1.1em;
+            margin: 0;
+            opacity: 0.95;
+        }
+
+        .cases-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px 60px 20px;
+        }
+
+        .category-section {
+            margin-bottom: 80px;
+        }
+
+        .category-header {
+            border-bottom: 3px solid #4CAF50;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+
+        .category-header h2 {
+            font-size: 2em;
+            color: #2E7D32;
+            margin: 0 0 10px 0;
+            display: flex;
+            align-items: center;
+        }
+
+        .category-icon {
+            width: 40px;
+            height: 40px;
+            background: #4CAF50;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        .cases-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .case-card {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .case-card:hover {
+            box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+            transform: translateY(-2px);
+        }
+
+        .case-header {
+            background: #f5f5f5;
+            padding: 20px;
+            border-bottom: 2px solid #4CAF50;
+        }
+
+        .case-title {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #2E7D32;
+            margin: 0 0 8px 0;
+        }
+
+        .case-meta {
+            font-size: 0.9em;
+            color: #666;
+            margin: 0;
+        }
+
+        .case-body {
+            padding: 25px;
+        }
+
+        .case-flow {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 25px;
+            align-items: center;
+        }
+
+        .flow-step {
+            background: #e8f5e9;
+            border-left: 4px solid #4CAF50;
+            padding: 10px 12px;
+            border-radius: 4px;
+            font-size: 0.95em;
+            font-weight: 500;
+            color: #2E7D32;
+            flex: 1;
+            min-width: 140px;
+        }
+
+        .flow-arrow {
+            width: 20px;
+            height: 2px;
+            background: #4CAF50;
+            position: relative;
+            display: none;
+        }
+
+        .flow-arrow::after {
+            content: '';
+            position: absolute;
+            right: -6px;
+            top: -3px;
+            width: 0;
+            height: 0;
+            border-left: 8px solid #4CAF50;
+            border-top: 5px solid transparent;
+            border-bottom: 5px solid transparent;
+        }
+
+        @media (max-width: 600px) {
+            .flow-step {
+                min-width: 100%;
+            }
+        }
+
+        .case-details {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .detail-section {
+            margin-bottom: 15px;
+        }
+
+        .detail-label {
+            font-weight: 600;
+            color: #2E7D32;
+            margin-bottom: 5px;
+            font-size: 0.95em;
+        }
+
+        .detail-content {
+            color: #555;
+            line-height: 1.6;
+            font-size: 0.95em;
+        }
+
+        .doctor-info {
+            background: #e3f2fd;
+            padding: 12px 15px;
+            border-radius: 4px;
+            margin-top: 15px;
+            font-size: 0.9em;
+            color: #1565c0;
+            border-left: 4px solid #1976d2;
+        }
+
+        .disclaimer {
+            background: #fff3e0;
+            border: 1px solid #ffe0b2;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 50px 0;
+        }
+
+        .disclaimer h3 {
+            color: #e65100;
+            margin-top: 0;
+        }
+
+        .disclaimer p {
+            color: #666;
+            margin: 10px 0;
+            line-height: 1.6;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+            color: white;
+            padding: 50px 30px;
+            text-align: center;
+            border-radius: 8px;
+            margin-top: 50px;
+        }
+
+        .cta-section h3 {
+            font-size: 1.8em;
+            margin: 0 0 15px 0;
+        }
+
+        .cta-section p {
+            font-size: 1.1em;
+            margin: 0 0 25px 0;
+            opacity: 0.95;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 4px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #2E7D32;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background: rgba(255,255,255,0.3);
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.4);
+        }
+
+        .info-box {
+            background: #f5f5f5;
+            border-left: 4px solid #4CAF50;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+
+        .info-box strong {
+            color: #2E7D32;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">원헬스동물의료센터</div>
+            <div class="header-info">
+                <span class="phone">☎ 052-247-7975</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <ul class="nav-list">
+                <li><a href="../index.html">홈</a></li>
+                <li><a href="hospital.html">병원 안내</a></li>
+                <li><a href="pet-health.html">반려동물정보</a></li>
+                <li><a href="basic-info.html">기본정보</a></li>
+                <li><a href="cases.html" class="active">진료케이스</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>진료케이스 안내</h1>
+        <p>원헬스동물의료센터의 임상 경험과 전문성을 확인하세요</p>
+    </div>
+
+    <!-- Main Content -->
+    <main class="cases-container">
+        <!-- 내과 진료케이스 -->
+        <section class="category-section">
+            <div class="category-header">
+                <h2>
+                    <span class="category-icon">🏥</span>
+                    내과 진료케이스
+                </h2>
+            </div>
+
+            <div class="info-box">
+                <strong>담당:</strong> 원장(내과 박사과정) 및 내과석사 2명
+                <br><strong>전문분야:</strong> 심장질환, 만성질환 관리, 난치성 질환
+            </div>
+
+            <div class="cases-grid">
+                <!-- Case 1: 심장질환 -->
+                <article class="case-card">
+                    <div class="case-header">
+                        <h3 class="case-title">심장질환 - 승모판막폐쇄부전증</h3>
+                        <p class="case-meta">환자: 치와와 (13세 암컷) | 진료: 내과석사</p>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-flow">
+                            <span class="flow-step">증상</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">검사</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">진단</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">치료</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">경과</span>
+                        </div>
+
+                        <div class="case-details">
+                            <div class="detail-section">
+                                <div class="detail-label">📋 증상</div>
+                                <div class="detail-content">
+                                    · 지속적인 기침 (밤중 악화)
+                                    <br>· 산책 시 피로 증가
+                                    <br>· 호흡수 증가 (분당 35회 이상)
+                                    <br>· 식욕 부진
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🔬 검사</div>
+                                <div class="detail-content">
+                                    · 흉부 X-ray: 좌심방, 좌심실 확대 및 폐부종 확인
+                                    <br>· 심초음파: 승모판막 폐쇄부전, 판막 두께 증가 확인
+                                    <br>· 심전도: 좌심실 비대 패턴
+                                    <br>· 혈액검사: BNP 상승 (신부전 동반 확인)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🩺 진단</div>
+                                <div class="detail-content">
+                                    ACVIM Stage C 승모판막폐쇄부전증
+                                    <br>(우심부전 증상 있음)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">💊 치료</div>
+                                <div class="detail-content">
+                                    · 약물 치료: ACE 억제제 (에날라프릴), 이뇨제 (푸로세미드), 피모벤단
+                                    <br>· 저염식 식이 관리 권장
+                                    <br>· 운동량 제한 상담
+                                    <br>· 주 1회 모니터링 (초음파, X-ray)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">📊 경과</div>
+                                <div class="detail-content">
+                                    치료 시작 2주 후: 기침 감소, 호흡수 정상화
+                                    <br>3개월 후: 폐부종 소실, 심장 크기 안정화
+                                    <br>현재 상태: 약물로 잘 관리되고 있으며 정기 검진 중
+                                </div>
+                            </div>
+
+                            <div class="doctor-info">
+                                ✓ 담당 수의사 자격: 내과석사
+                                <br>심장질환 진단 및 관리 전문
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Case 2: 만성신장병 -->
+                <article class="case-card">
+                    <div class="case-header">
+                        <h3 class="case-title">만성질환 - 만성신장병 3기</h3>
+                        <p class="case-meta">환자: 포메라니안 (11세 수컷) | 진료: 원장(박사과정)</p>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-flow">
+                            <span class="flow-step">증상</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">검사</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">진단</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">치료</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">경과</span>
+                        </div>
+
+                        <div class="case-details">
+                            <div class="detail-section">
+                                <div class="detail-label">📋 증상</div>
+                                <div class="detail-content">
+                                    · 다음 다뇨 증가 (음수량 3배 증가, 배뇨 횟수 2배)
+                                    <br>· 체중 감소 (3개월간 2kg)
+                                    <br>· 식욕 감소
+                                    <br>· 무기력함
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🔬 검사</div>
+                                <div class="detail-content">
+                                    · 혈액검사: 크레아티닌 2.8 mg/dL, BUN 72 mg/dL
+                                    <br>· 뇨검사: 단백뇨 (+2), 비중 1.008
+                                    <br>· 복부초음파: 신장 에코구조 불규칙, 피질 감소
+                                    <br>· SDMA: 45 μg/dL (신장 손상 확인)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🩺 진단</div>
+                                <div class="detail-content">
+                                    IRIS Stage 3 만성신장병
+                                    <br>(혈압 정상, 단백뇨 있음)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">💊 치료</div>
+                                <div class="detail-content">
+                                    · 식이요법: 신장병 전용 저단백 식단 (단백질 14%, 인 0.4%)
+                                    <br>· 약물: 혈압강하제 (암로디핀), 인결합제
+                                    <br>· 피하수액 치료: 주 2회 (탈수 방지)
+                                    <br>· 혈액검사: 월 1회 모니터링
+                                    <br>· 혈압 측정: 월 1회
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">📊 경과</div>
+                                <div class="detail-content">
+                                    치료 시작 1개월: 다음다뇨 개선, 식욕 회복
+                                    <br>3개월: 크레아티닌 안정화 (2.6으로 감소), 체중 유지
+                                    <br>6개월: 신장 질환 진행 멈춤, 삶의 질 유지
+                                </div>
+                            </div>
+
+                            <div class="doctor-info">
+                                ✓ 담당 수의사 자격: 내과 박사과정
+                                <br>신장질환 장기 관리 전문
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Case 3: 당뇨병 -->
+                <article class="case-card">
+                    <div class="case-header">
+                        <h3 class="case-title">만성질환 - 당뇨병</h3>
+                        <p class="case-meta">환자: 라브라도 (9세 수컷) | 진료: 내과석사</p>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-flow">
+                            <span class="flow-step">증상</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">검사</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">진단</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">치료</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">경과</span>
+                        </div>
+
+                        <div class="case-details">
+                            <div class="detail-section">
+                                <div class="detail-label">📋 증상</div>
+                                <div class="detail-content">
+                                    · 다음다뇨 (음수량 4배, 빈뇨)
+                                    <br>· 체중 감소 (2개월간 4kg)
+                                    <br>· 식욕 증가에도 불구하고 체중 감소
+                                    <br>· 처지는 뒷다리 (당뇨병성 신경증)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🔬 검사</div>
+                                <div class="detail-content">
+                                    · 혈액검사: 혈당 450 mg/dL, 프룩토사민 400 μmol/L (심한 고혈당)
+                                    <br>· 뇨검사: 당뇨 (+3), 케톤 음성
+                                    <br>· 복부초음파: 당뇨병성 백내장 조기 변화
+                                    <br>· 신장 기능: 정상 범위 (조기 진단 효과)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🩺 진단</div>
+                                <div class="detail-content">
+                                    인슐린 의존성 당뇨병
+                                    <br>(비만력 있음)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">💊 치료</div>
+                                <div class="detail-content">
+                                    · 인슐린 치료: 글라진 8 units, 1일 2회 피하주사
+                                    <br>· 저탄수 당뇨병 식단: 체중 감량 (30kg → 25kg 목표)
+                                    <br>· 혈당 모니터링: 초기 주 2회, 유지 월 1회
+                                    <br>· 산책 및 운동 강화 (주 3회 이상)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">📊 경과</div>
+                                <div class="detail-content">
+                                    치료 2주: 혈당 개선 (350 mg/dL), 다뇨 감소
+                                    <br>1개월: 혈당 200 mg/dL, 체중 감소 시작
+                                    <br>3개월: 혈당 안정화 (120-140 mg/dL), 뒷다리 회복 중
+                                    <br>6개월: 인슐린 용량 감소 추세, 완화 가능성 평가 중
+                                </div>
+                            </div>
+
+                            <div class="doctor-info">
+                                ✓ 담당 수의사 자격: 내과석사
+                                <br>당뇨병 인슐린 치료 전문
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 외과 진료케이스 -->
+        <section class="category-section">
+            <div class="category-header">
+                <h2>
+                    <span class="category-icon">🏨</span>
+                    외과 진료케이스
+                </h2>
+            </div>
+
+            <div class="info-box">
+                <strong>담당:</strong> 외과석사 1명
+                <br><strong>전문분야:</strong> 정형외과, 일반외과, 복강경 수술
+            </div>
+
+            <div class="cases-grid">
+                <!-- Case 1: 십자인대 -->
+                <article class="case-card">
+                    <div class="case-header">
+                        <h3 class="case-title">정형외과 - 전방십자인대 파열</h3>
+                        <p class="case-meta">환자: 진돗개 (7세 암컷) | 진료: 외과석사</p>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-flow">
+                            <span class="flow-step">증상</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">검사</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">진단</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">치료</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">경과</span>
+                        </div>
+
+                        <div class="case-details">
+                            <div class="detail-section">
+                                <div class="detail-label">📋 증상</div>
+                                <div class="detail-content">
+                                    · 갑작스러운 뒷다리 절음 (우측)
+                                    <br>· 체중 부하 거부
+                                    <br>· 관절부종 (우측 무릎 부위)
+                                    <br>· 뛰거나 뒹굴 때 통증
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🔬 검사</div>
+                                <div class="detail-content">
+                                    · 신체검사: Cranial drawer sign 양성, Tibial thrust test 양성
+                                    <br>· X-ray (측면): 관절액 증가로 인한 관절낭 부종
+                                    <br>· 초음파: 인대 단열 확인, 반월연골판 손상 없음
+                                    <br>· 혈액검사: 정상 범위
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🩺 진단</div>
+                                <div class="detail-content">
+                                    우측 전방십자인대 완전 파열
+                                    <br>(반월연골판 손상 없음)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">💊 치료</div>
+                                <div class="detail-content">
+                                    · 수술: TPLO (Tibial Plateau Leveling Osteotomy)
+                                    <br>&nbsp;&nbsp;&nbsp;- 수술 시간: 60분
+                                    <br>&nbsp;&nbsp;&nbsp;- 재건성형 방식 정형외과 수술
+                                    <br>&nbsp;&nbsp;&nbsp;- 플레이트 고정으로 생역학적 안정성 회복
+                                    <br>· 수술 후 재활: 8주 보행 제한, 점진적 운동 복구
+                                    <br>· 통증 관리: NSAIDs 3주
+                                    <br>· 물리 치료: 수중 운동, 냉온찜질
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">📊 경과</div>
+                                <div class="detail-content">
+                                    수술 2주: 붓기 감소, 체중 부하 50% 회복
+                                    <br>4주: 완전 체중 부하 시작
+                                    <br>8주: 정상 보행 회복, 절음 소실
+                                    <br>3개월: 산책 정상화, 운동 회복
+                                    <br>현재: 정상 활동, 정기 X-ray 검진 중
+                                </div>
+                            </div>
+
+                            <div class="doctor-info">
+                                ✓ 담당 수의사 자격: 외과석사
+                                <br>정형외과 재건수술 전문
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Case 2: 종양 제거 -->
+                <article class="case-card">
+                    <div class="case-header">
+                        <h3 class="case-title">일반외과 - 피부종양 제거</h3>
+                        <p class="case-meta">환자: 말티즈 (10세 암컷) | 진료: 외과석사</p>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-flow">
+                            <span class="flow-step">증상</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">검사</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">진단</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">치료</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">경과</span>
+                        </div>
+
+                        <div class="case-details">
+                            <div class="detail-section">
+                                <div class="detail-label">📋 증상</div>
+                                <div class="detail-content">
+                                    · 등 부위에서 3개월간 성장하는 종양
+                                    <br>· 크기: 약 3cm × 2cm
+                                    <br>· 진물 및 괴사
+                                    <br>· 가려움증 (과도한 핥기)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🔬 검사</div>
+                                <div class="detail-content">
+                                    · 신체검사: 피부종양, 주변 부종 없음
+                                    <br>· 세침흡입생검: 비만세포암(Mast Cell Tumor) 의심
+                                    <br>· 복부초음파: 복강 내 병변 없음, 림프절 정상
+                                    <br>· 종양마커: 정상
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🩺 진단</div>
+                                <div class="detail-content">
+                                    피부 비만세포암(Grade 2)
+                                    <br>(국소적, 림프절 전이 없음)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">💊 치료</div>
+                                <div class="detail-content">
+                                    · 외과 절제: 광범위 절제 (주변 정상 조직 2cm 포함)
+                                    <br>&nbsp;&nbsp;&nbsp;- 수술 시간: 45분
+                                    <br>&nbsp;&nbsp;&nbsp;- 봉합: 피부 4-0 흡수성 봉합사
+                                    <br>· 조직병리검사: 음성 절제연 확인
+                                    <br>· 수술 후 항히스타민제 및 제산제 처방
+                                    <br>· 항생제: 7일
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">📊 경과</div>
+                                <div class="detail-content">
+                                    수술 1주: 봉합선 양호, 감염 없음
+                                    <br>2주: 봉합사 제거, 완전 치유
+                                    <br>1개월: 절제부 완전 회복, 모발 재생
+                                    <br>3개월 추적검사: 재발 없음
+                                    <br>현재: 정기 모니터링, 재발 없음 (1년 경과)
+                                </div>
+                            </div>
+
+                            <div class="doctor-info">
+                                ✓ 담당 수의사 자격: 외과석사
+                                <br>종양 절제 및 병리 확인 전문
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Case 3: 골절 -->
+                <article class="case-card">
+                    <div class="case-header">
+                        <h3 class="case-title">정형외과 - 폐쇄성 골절</h3>
+                        <p class="case-meta">환자: 시추 (4세 수컷) | 진료: 외과석사</p>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-flow">
+                            <span class="flow-step">증상</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">검사</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">진단</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">치료</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">경과</span>
+                        </div>
+
+                        <div class="case-details">
+                            <div class="detail-section">
+                                <div class="detail-label">📋 증상</div>
+                                <div class="detail-content">
+                                    · 좌측 앞다리 심각한 절음
+                                    <br>· 체중 부하 불가능
+                                    <br>· 다리 부종 및 멍
+                                    <br>· 통증 호소
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🔬 검사</div>
+                                <div class="detail-content">
+                                    · X-ray (전후상/측면): 요골 및 척골 mid-shaft 비전위 골절
+                                    <br>· 신체검사: 신경 혈관 손상 없음, 피부 손상 없음 (폐쇄성)
+                                    <br>· 혈액검사: 정상
+                                    <br>· 마취 전 검사: 안전함
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🩺 진단</div>
+                                <div class="detail-content">
+                                    좌측 요골 및 척골 폐쇄성 나선형 골절
+                                    <br>(비전위, 신경혈관 손상 없음)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">💊 치료</div>
+                                <div class="detail-content">
+                                    · 외과적 고정: 압박 플레이트(Compression plate) 및 나선 나사
+                                    <br>&nbsp;&nbsp;&nbsp;- 요골 요측에 3.5mm DCP 플레이트 7개 홀
+                                    <br>&nbsp;&nbsp;&nbsp;- 수술 시간: 90분
+                                    <br>· 수술 후 체외고정: 5주
+                                    <br>· 재활: 점진적 보행 제한 해제
+                                    <br>· 통증 관리: NSAIDs 3주
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">📊 경과</div>
+                                <div class="detail-content">
+                                    수술 2주: X-ray 확인 - 안정적 고정
+                                    <br>4주: 체중 부하 시작
+                                    <br>8주: 골유합 진행, 운동 증가
+                                    <br>12주: 완전 골유합, 정상 보행 회복
+                                    <br>현재: 정상 활동, 플레이트 제거 계획 중 (18개월 후)
+                                </div>
+                            </div>
+
+                            <div class="doctor-info">
+                                ✓ 담당 수의사 자격: 외과석사
+                                <br>정형외과 고정 수술 전문
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 치과 진료케이스 -->
+        <section class="category-section">
+            <div class="category-header">
+                <h2>
+                    <span class="category-icon">🦷</span>
+                    치과 진료케이스
+                </h2>
+            </div>
+
+            <div class="info-box">
+                <strong>담당:</strong> 내과석사 및 외과석사
+                <br><strong>전문분야:</strong> 스케일링, 발치, 구강종양 제거, 치주질환
+            </div>
+
+            <div class="cases-grid">
+                <!-- Case 1: 스케일링 -->
+                <article class="case-card">
+                    <div class="case-header">
+                        <h3 class="case-title">치과 - 전문가용 스케일링</h3>
+                        <p class="case-meta">환자: 푸들 (8세 암컷) | 진료: 내과석사</p>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-flow">
+                            <span class="flow-step">증상</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">검사</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">진단</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">치료</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">경과</span>
+                        </div>
+
+                        <div class="case-details">
+                            <div class="detail-section">
+                                <div class="detail-label">📋 증상</div>
+                                <div class="detail-content">
+                                    · 악취 (구취)
+                                    <br>· 치아 변색 (갈색 및 검은색)
+                                    <br>· 뭔가를 씹을 때 불편함
+                                    <br>· 음식 회피 행동
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🔬 검사</div>
+                                <div class="detail-content">
+                                    · 구강 검사: 치석 축적 (모든 치아), 경도 잇몸 출혈
+                                    <br>· 치주 포켓 측정: 최대 3mm
+                                    <br>· 치과 X-ray: 치조골 2-3mm 소실, 우식증 없음
+                                    <br>· 전신 검사: 전신마취 안전 (혈액검사 정상)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🩺 진단</div>
+                                <div class="detail-content">
+                                    치주질환 1기 (gingivitis)
+                                    <br>(광범위 치석 축적, 가역적)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">💊 치료</div>
+                                <div class="detail-content">
+                                    · 전신마취 및 스케일링
+                                    <br>&nbsp;&nbsp;&nbsp;- 고주파 초음파 스케일러로 치석 제거
+                                    <br>&nbsp;&nbsp;&nbsp;- 수술 시간: 45분
+                                    <br>&nbsp;&nbsp;&nbsp;- 루트 플래닝 (치근활택)
+                                    <br>&nbsp;&nbsp;&nbsp;- 폴리싱 및 불소 도포
+                                    <br>· 수술 후 항생제: 5일
+                                    <br>· 통증 관리: NSAIDs 3일
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">📊 경과</div>
+                                <div class="detail-content">
+                                    스케일링 직후: 깨끗한 치아 표면 확인
+                                    <br>1주: 구취 소실, 잇몸 부종 감소
+                                    <br>2주: 완전 회복, 음식 섭취 개선
+                                    <br>3개월: 잇몸 건강 유지, 재침착 없음
+                                    <br>권장사항: 6개월마다 정기 스케일링
+                                </div>
+                            </div>
+
+                            <div class="doctor-info">
+                                ✓ 담당 수의사 자격: 내과석사
+                                <br>치주질환 예방 및 관리 전문
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Case 2: 발치 -->
+                <article class="case-card">
+                    <div class="case-header">
+                        <h3 class="case-title">치과 - 다중 발치 수술</h3>
+                        <p class="case-meta">환자: 믹스견 (12세 수컷) | 진료: 외과석사</p>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-flow">
+                            <span class="flow-step">증상</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">검사</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">진단</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">치료</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">경과</span>
+                        </div>
+
+                        <div class="case-details">
+                            <div class="detail-section">
+                                <div class="detail-label">📋 증상</div>
+                                <div class="detail-content">
+                                    · 심한 구취
+                                    <br>· 음식물 섭취 어려움 (음식 질질 끌기)
+                                    <br>· 잇몸 농양 및 진물
+                                    <br>· 얼굴 부종 (좌측)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🔬 검사</div>
+                                <div class="detail-content">
+                                    · 구강 검사: 좌측 상악 대구치 우식증, 잇몸 농양
+                                    <br>· 치과 X-ray: 상악 좌측 대구치 근단 병소 확인
+                                    <br>· 혈액검사: 염증 마커 약간 상승
+                                    <br>· CT: 농양 범위 확인, 뼈 손상 3mm 이상
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🩺 진단</div>
+                                <div class="detail-content">
+                                    상악 좌측 대구치 2개 우식증
+                                    <br>(치근단 농양 동반)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">💊 치료</div>
+                                <div class="detail-content">
+                                    · 전신마취 및 발치 수술
+                                    <br>&nbsp;&nbsp;&nbsp;- 상악 좌측 대구치 2개 발치
+                                    <br>&nbsp;&nbsp;&nbsp;- 수술 시간: 60분
+                                    <br>&nbsp;&nbsp;&nbsp;- 치와 제거 및 골벽 정리
+                                    <br>&nbsp;&nbsp;&nbsp;- 농양 제거 및 세척
+                                    <br>&nbsp;&nbsp;&nbsp;- 봉합: 흡수성 봉합사 4-0
+                                    <br>· 항생제: 10일 (감염 치료)
+                                    <br>· 통증 관리: NSAIDs 5일
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">📊 경과</div>
+                                <div class="detail-content">
+                                    수술 직후: 부종 있음, 통증 관리됨
+                                    <br>1주: 부종 감소, 봉합선 양호
+                                    <br>2주: 봉합사 제거, 상처 치유 완료
+                                    <br>1개월: 구취 소실, 음식 섭취 개선
+                                    <br>3개월: 완전 회복, 정상 식사 (소프트 음식 권장)
+                                </div>
+                            </div>
+
+                            <div class="doctor-info">
+                                ✓ 담당 수의사 자격: 외과석사
+                                <br>치과 발치 및 농양 치료 전문
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Case 3: 구강종양 -->
+                <article class="case-card">
+                    <div class="case-header">
+                        <h3 class="case-title">치과 - 구강종양 제거</h3>
+                        <p class="case-meta">환자: 요크셔테리어 (11세 암컷) | 진료: 외과석사</p>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-flow">
+                            <span class="flow-step">증상</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">검사</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">진단</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">치료</span>
+                            <span class="flow-arrow"></span>
+                            <span class="flow-step">경과</span>
+                        </div>
+
+                        <div class="case-details">
+                            <div class="detail-section">
+                                <div class="detail-label">📋 증상</div>
+                                <div class="detail-content">
+                                    · 잇몸에 혹 발생 (우측 상악)
+                                    <br>· 진물 및 냄새
+                                    <br>· 뭔가 씹을 때 불편함
+                                    <br>· 음식 회피
+                                    <br>· 크기 증가 (1개월간)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🔬 검사</div>
+                                <div class="detail-content">
+                                    · 구강 검사: 우측 상악 잇몸에 2.5cm 종양
+                                    <br>· 세침흡입생검: 개의 방선균종 의심
+                                    <br>· 치과 X-ray: 치조골 소실 2-3mm, 균질한 방사능 음영
+                                    <br>· CT: 종양 크기 및 침습 범위 평가
+                                    <br>· 전신 검사: 림프절 정상, 원격 전이 없음
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">🩺 진단</div>
+                                <div class="detail-content">
+                                    개의 방선균종(Acanthomatous ameloblastoma)
+                                    <br>(국소적, 예후 양호)
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">💊 치료</div>
+                                <div class="detail-content">
+                                    · 외과 절제: 광범위 절제 및 경계 정형외과 절제
+                                    <br>&nbsp;&nbsp;&nbsp;- 우측 상악 병소 부위 충분한 마진 제거
+                                    <br>&nbsp;&nbsp;&nbsp;- 수술 시간: 75분
+                                    <br>&nbsp;&nbsp;&nbsp;- 인접 치아 2개 발치 (안전 마진)
+                                    <br>&nbsp;&nbsp;&nbsp;- 뼈 재형성 (contouring)
+                                    <br>&nbsp;&nbsp;&nbsp;- 봉합: 흡수성 4-0
+                                    <br>· 조직병리검사: 음성 절제연 확인
+                                    <br>· 항생제: 7일
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <div class="detail-label">📊 경과</div>
+                                <div class="detail-content">
+                                    수술 1주: 부종 감소, 통증 관리됨
+                                    <br>2주: 봉합사 제거, 상처 치유 양호
+                                    <br>1개월: 완전 회복, 음식 섭취 개선
+                                    <br>3개월: 수술 부위 완전 회복, 모양 정상화
+                                    <br>6개월: 재발 없음, 정기 모니터링 중
+                                </div>
+                            </div>
+
+                            <div class="doctor-info">
+                                ✓ 담당 수의사 자격: 외과석사
+                                <br>구강종양 절제 및 재건 전문
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Disclaimer -->
+        <div class="disclaimer">
+            <h3>⚠️ 개인정보 및 환자 동의</h3>
+            <p>
+                <strong>본 진료케이스는 실제 환자의 치료 경험을 바탕으로 작성되었습니다.</strong> 모든 사진 및 세부 정보는 보호자의 명시적 동의하에 공개되었으며, 환자의 프라이버시를 보호하기 위해 개인 정보는 최소화되었습니다.
+            </p>
+            <p>
+                📸 <strong>수술 전후 사진:</strong> 외과 진료케이스에 사진을 포함할 수 있으며, 모든 사진은 보호자의 서면 동의 후 게시됩니다.
+            </p>
+            <p>
+                ⚠️ <strong>중요:</strong> 제시된 증상과 치료 경로는 각 환자마다 다를 수 있습니다. 본 정보는 교육용이며, 실제 진단 및 치료는 전문 수의사의 직접 상담이 필요합니다.
+            </p>
+            <p>
+                ✅ <strong>세부 진단 및 치료 계획:</strong> 개별 환자의 상태에 따라 다를 수 있습니다. 의료 결정은 반드시 전문 수의사와 상담 후 내려주시기 바랍니다.
+            </p>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="cta-section">
+            <h3>반려동물의 건강이 걱정되신가요?</h3>
+            <p>원헬스동물의료센터의 전문 수의사팀이 도움을 드립니다</p>
+            <div class="cta-buttons">
+                <a href="tel:052-247-7975" class="btn btn-primary">☎ 전화 상담</a>
+                <a href="hospital.html" class="btn btn-secondary">병원 안내 보기</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>원헬스동물의료센터</h3>
+                <p>
+                    주소: 울산광역시 남구 북부순환도로 23 경민빌딩 1층
+                    <br>전화: 052-247-7975
+                    <br>시간: 월-금 09:00~19:00 | 토 09:00~18:00 | 일 휴무
+                </p>
+            </div>
+            <div class="footer-section">
+                <h3>의료팀</h3>
+                <p>
+                    원장: 내과 박사과정
+                    <br>내과 석사 2명
+                    <br>외과 석사 1명
+                    <br>영상 석사 1명
+                </p>
+            </div>
+            <div class="footer-section">
+                <h3>진료 분야</h3>
+                <p>
+                    내과 진료
+                    <br>정형외과·일반외과
+                    <br>동물치과
+                    <br>영상진단
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 원헬스동물의료센터. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
